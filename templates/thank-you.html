@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teşekkürler</title>
+    <style>
+        body {
+            font-family: Didot, serif;
+            background-color: #000;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            text-align: center;
+            padding: 40px;
+            width: 90%;
+            max-width: 500px;
+        }
+
+        h2 {
+            color: #800000;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1.1em;
+            margin-bottom: 15px;
+        }
+
+        .order-number {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            margin-top: 30px;
+        }
+
+        .btn {
+            margin-top: 30px;
+            padding: 12px 24px;
+            background-color: #800000;
+            color: #fff;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #a00000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Teşekkürler!</h2>
+        <p>Bizi tercih ettiğiniz için teşekkür ederiz. Siparişiniz en kısa sürede işleme alınacaktır.</p>
+        <p class="order-number">Sipariş Numaranız: <span>#{{ order_id }}</span></p>
+
+        <img src="{{ url_for('static', filename='logo.png') }}" alt="Site Logosu">
+
+        <form action="/" method="GET">
+            <button type="submit" class="btn">Ana Sayfaya Dön</button>
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kişisel Bilgiler</title>
+    <link href="https://fonts.googleapis.com/css2?family=Didot&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Didot', serif;
+            background-color: #000000;
+            color: #f8f8f8;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 600px;
+            font-size: 16px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #f8f8f8;
+        }
+
+        .form-row {
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        label {
+            font-size: 14px;
+            font-weight: bold;
+            color: #800000;
+            position: absolute;
+            top: -20px;
+            left: 0;
+        }
+
+        input, select {
+            width: 100%;
+            font-size: 16px;
+            border: none;
+            border-bottom: 1px solid #555;
+            background: transparent;
+            color: #f8f8f8;
+            padding: 5px 0;
+            outline: none;
+        }
+
+        input:focus, select:focus {
+            border-bottom: 1px solid #800000;
+        }
+
+        .radio-group {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 10px;
+            padding-top: 10px;
+        }
+
+        .radio-container {
+            position: relative;
+            cursor: pointer;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .radio-container input[type="radio"] {
+            display: none;
+        }
+
+        .radio-container .radio-button {
+            width: 16px;
+            height: 16px;
+            border: 2px solid #555;
+            border-radius: 0%;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .radio-container input[type="radio"]:checked + .radio-button {
+            background-color: #800000;
+            border-color: #800000;
+        }
+
+        .radio-container input[type="radio"]:checked + .radio-button::after {
+            content: '';
+            display: block;
+            width: 8px;
+            height: 8px;
+            background-color: #f8f8f8;
+            border-radius: 0%;
+            margin: auto;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #800000;
+            color: #f8f8f8;
+            border: none;
+            border-radius: 0px;
+            font-family: 'Didot', serif; /* Yazı tipi burada tanımlanır */
+            font-weight: bold;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #660000;
+        }
+
+        @media (max-width: 768px) {
+            .radio-group {
+                flex-direction: column;
+                gap: 10px;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Kişisel Bilgiler</h1>
+    <form action="/personal" method="POST">
+        <div class="form-row">
+            <label for="ad">Ad:</label>
+            <input type="text" id="ad" name="ad" required maxlength="30">
+        </div>
+        <div class="form-row">
+            <label for="soyad">Soyad:</label>
+            <input type="text" id="soyad" name="soyad" required maxlength="30">
+        </div>
+        <div class="form-row">
+            <label for="email">E-posta:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <div class="form-row">
+            <label for="telefon">Telefon:</label>
+            <input type="tel" id="telefon" name="telefon" required maxlength="11" required pattern="^05\d{9}$" placeholder="05xxxxxxxxx">
+        </div>
+        <div class="form-row">
+            <label>Cinsiyet:</label>
+            <div class="radio-group">
+                <label class="radio-container">Erkek
+                    <input type="radio" name="cinsiyet" value="Erkek" required>
+                    <span class="radio-button"></span>
+                </label>
+                <label class="radio-container">Kadın
+                    <input type="radio" name="cinsiyet" value="Kadın" required>
+                    <span class="radio-button"></span>
+                </label>
+                <label class="radio-container">Diğer
+                    <input type="radio" name="cinsiyet" value="Diğer" required checked>
+                    <span class="radio-button"></span>
+                </label>
+            </div>
+            <div class="form-row">
+            <label for="sifre">Şifre:</label>
+<input
+  type="password"
+  id="sifre"
+  name="sifre"
+  required
+  pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[\W_]).{8,}$"
+  title="Şifre en az 8 karakter olmalı ve büyük harf, küçük harf, rakam ve özel karakter içermelidir."
+  placeholder="Güçlü bir şifre girin"
+>
+
+        </div>
+        </div>
+        <button type="submit">Kaydet ve Devam Et</button>
+        {% if hata %}
+          <p style="color:red;">{{ hata }}</p>
+        {% endif %}
+
+    </form>
+</body>
+</html>

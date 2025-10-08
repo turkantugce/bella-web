@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ürünler</title>
+    <style>
+        body {
+            font-family: Didot, serif;
+            background-color: black;
+            color: white;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+        }
+
+        #filters {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            gap: 10px;
+        }
+
+        #urun-listesi {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 20px;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .urun {
+            background-color: black;
+            border: 2px solid #800000;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            position: relative;
+            height: 520px; /* Daha uzun ürün çerçevesi için */
+        }
+
+        .urun img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        .urun h3, .urun p {
+            margin: 5px 0;
+        }
+
+        .sepete-ekle {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 10px;
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .sepete-ekle:hover {
+            background-color: #a00000;
+        }
+
+        #kategori, #fiyat-araligi {
+            padding: 10px;
+            background-color: #222;
+            color: white;
+            border: 2px solid #800000;
+        }
+
+        #filters button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        #filters button:hover {
+            background-color: #a00000;
+        }
+
+        header button {
+            background-color: #800000;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+        }
+
+        header button:hover {
+            background-color: #a00000;
+        }
+
+        header a {
+            text-decoration: none;
+            color: white;
+        }
+
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Ürünler</h1>
+<header>
+    <div id="filters">
+        <select id="kategori">
+            <option value="tum">Kategori: Tümü</option>
+            <option value="Cilt Bakım">Cilt Bakım</option>
+            <option value="Vücut Bakım">Vücut Bakım</option>
+            <option value="Saç Bakım">Saç Bakım</option>
+            <option value="Parfüm">Parfüm</option>
+            <option value="Dudak">Dudak</option>
+        </select>
+
+        <select id="fiyat-araligi">
+            <option value="0-10000">Fiyat: Tümü</option>
+            <option value="0-500">0 - 500 TL</option>
+            <option value="500-1000">500 - 1000 TL</option>
+            <option value="1000-3000">1000 - 3000 TL</option>
+            <option value="3000-10000">3000 - 10000 TL</option>
+        </select>
+        <button onclick="filtrele()">Filtrele</button>
+    </div>
+
+    <div style="display: flex; gap: 10px; align-items: center;">
+        {% if session.get('user') %}
+            <span style="color: white; font-size: 16px;">Hoş geldin, {{ session['user'] }}</span>
+            <form action="/logout" method="POST" style="margin: 0;">
+                <button type="submit">Çıkış Yap</button>
+            </form>
+        {% else %}
+            <a href="/login"><button>Giriş Yap</button></a>
+        {% endif %}
+        <a href="/cart"><button>Sepeti Görüntüle</button></a>
+    </div>
+</header>
+
+    <ul id="urun-listesi"></ul>
+
+    <script>
+        const products = [
+        { name: "OUAI Shampoo", category: "Saç Bakım", price: 1500, image: "https://i.pinimg.com/736x/77/5b/3c/775b3ccd80fde37aa36d60358886b3ee.jpg" },
+        { name: "CHARONIKA Body Wash", category: "Vücut Bakım", price: 900, image: "https://i.pinimg.com/736x/5f/e2/3d/5fe23dd7e5f0e705a053eb7669b52ae2.jpg" },
+        { name: "OLAPLEX. Hair Perfector", category: "Saç Bakım", price: 1200, image: "https://i.pinimg.com/736x/d7/c0/db/d7c0dbafc3af7775bb052631bf762788.jpg" },
+        { name: "The Ordinary Peeling Solution", category: "Cilt Bakım", price: 750, image: "https://i.pinimg.com/736x/8b/b7/21/8bb7216d3854b5906af7d9389fef4e13.jpg" },
+        { name: "The Ordinary Niacinamide 10% Serum", category: "Cilt Bakım", price: 1000, image: "https://i.pinimg.com/736x/8b/36/17/8b361795235f9b88ad45b49a31852bd6.jpg" },
+        { name: "The Ordinary Glycolic Acid 7%", category: "Cilt Bakım", price: 1300, image: "https://i.pinimg.com/736x/c7/1e/40/c71e40248257cfc3acdfa339525c0019.jpg" },
+        { name: "LUX UNFILTERED Lip Serum", category: "Dudak", price: 600, image: "https://i.pinimg.com/736x/a8/7d/1b/a87d1b74c7f74b50642c45d93690eace.jpg" },
+        { name: "ETUDE Oil Tint", category: "Dudak", price: 1100, image: "https://i.pinimg.com/736x/32/f9/0c/32f90cd6e644e1409815efca77f24686.jpg" },
+        { name: "minima|liste| Parfüm", category: "Parfüm", price: 2000, image: "https://i.pinimg.com/736x/78/68/2b/78682bb654fbdadf83ad33543375cf7b.jpg" },
+        { name: "MIFA All-Over Skin Dew", category: "Cilt Bakım", price: 1000, image: "https://i.pinimg.com/736x/75/3a/79/753a79ac548456591609a2279fe6acd0.jpg" },
+        { name: "phykology Toner", category: "Cilt Bakım", price: 1050, image: "https://i.pinimg.com/736x/c3/b6/96/c3b6967f6b0448af6ec0af14d14c83c5.jpg" },
+        { name: "INTENSIVE GLOW C+ Serum", category: "Cilt Bakım", price: 1000, image: "https://i.pinimg.com/736x/4a/55/4b/4a554b7a7bee6da47cc676d53517e845.jpg" },
+        { name: "RAWOUEST Ampoule Serum", category: "Cilt Bakım", price: 1250, image: "https://i.pinimg.com/736x/e9/80/07/e98007721404fb15dc818a81d284fa9b.jpg" },
+        { name: "audrey&young I LIKE; Red Sweetone Serum", category: "Cilt Bakım", price: 1400, image: "https://i.pinimg.com/736x/94/f0/5d/94f05d7f6382a842de9e481b70ece2a2.jpg" },
+        { name: "prose Hair Oil", category: "Saç Bakım", price: 1600, image: "https://i.pinimg.com/736x/86/0c/ea/860cea6ed82a7f2352806e0b7ebfd167.jpg" },
+        { name: "Typology Serum", category: "Cilt Bakım", price: 800, image: "https://i.pinimg.com/736x/f9/57/13/f957138381c5fca32195b9e7c1957b5e.jpg" },
+        { name: "Rescue me Hand Sanitizer", category: "Vücut Bakım", price: 450, image: "https://i.pinimg.com/736x/8c/7c/90/8c7c905eeb0603951e1fa0bb375dd955.jpg" },
+        { name: "Organic Lab Lotion", category: "Vücut Bakım", price: 850, image: "https://i.pinimg.com/736x/c2/58/97/c25897bfe56fca93069927d3d6be0380.jpg" },
+        { name: "LOVB LOVB Forment Cream", category: "Cilt Bakım", price: 950, image: "https://i.pinimg.com/736x/e1/a3/64/e1a36487271adae8925317e681cf885c.jpg" },
+        { name: "Act+Acre Hair Cleanse", category: "Saç Bakım", price: 550, image: "https://i.pinimg.com/736x/7f/f1/6f/7ff16f25ebc48f5158779a3294731ede.jpg" },
+        { name: "Act+Acre Hair Cleanse+Conditioner", category: "Saç Bakım", price: 1000, image: "https://i.pinimg.com/736x/14/38/f0/1438f03b4df233667e8456986088aa45.jpg" },
+        { name: "Beauty of Joseon Sulwhasoo", category: "Saç Bakım", price: 1200, image: "https://i.pinimg.com/736x/a3/df/9b/a3df9b36be8c21a612ea02f08e22b8af.jpg" },
+        { name: "SoKind Shampoo", category: "Saç Bakım", price: 300, image: "https://i.pinimg.com/736x/01/f9/e1/01f9e1d01dc251f0f6695f81fb97cd03.jpg" },
+        { name: "CENTELLA Cleansing Oil", category: "Cilt Bakım", price: 1150, image: "https://i.pinimg.com/736x/41/d8/5b/41d85b9fa6d00056c8e5bdc1708c4ac5.jpg" },
+        { name: "AVEDA blonde revival Purple Shampoo", category: "Saç Bakım", price: 400, image: "https://i.pinimg.com/736x/40/2b/64/402b64240a65356e817b800bc94e34e6.jpg" },
+        { name: "Brillare Home Shower Gel", category: "Vücut Bakım", price: 250, image: "https://i.pinimg.com/736x/e0/c8/38/e0c838defd2d99f772c72622d68b553e.jpg" },
+        { name: "AROMATICA Rosemary Shampoo", category: "Saç Bakım", price: 600, image: "https://i.pinimg.com/736x/3f/03/9d/3f039d9cb53419109324e6130400857a.jpg" },
+        { name: "MIAMI BEACH BUM Body Cream", category: "Vücut Bakım", price: 500, image: "https://i.pinimg.com/736x/ab/84/a8/ab84a807fed85e94ae2aaa8e172b66cf.jpg" },
+        { name: "LUX UNFILTERED Body Cream", category: "Vücut Bakım", price: 900, image: "https://i.pinimg.com/736x/06/7d/0c/067d0c048c10b2124693f7d535f3b05f.jpg" },
+        { name: "IRRESISTIBLE GIVENCHY", category: "Parfüm", price: 3000, image: "https://i.pinimg.com/736x/8a/61/fd/8a61fd97ae78a8e47b31ee084ec06c35.jpg" },
+        { name: "TOM FORD Lost Cherry", category: "Parfüm", price: 4000, image: "https://i.pinimg.com/736x/51/a8/c8/51a8c894bde6043e0b76edceda5b719a.jpg" },
+        { name: "TOM FORD Bitter Peach", category: "Parfüm", price: 4000, image: "https://i.pinimg.com/736x/be/16/36/be1636c96e9f92682ad338337646f121.jpg" },
+        { name: "Yves Saint Laurent Libre", category: "Parfüm", price: 6000, image: "https://i.pinimg.com/736x/9d/12/64/9d1264d594f1da215fea7f6f2f2319ff.jpg" },
+        { name: "AERIN Tangier Vanille", category: "Parfüm", price: 3500, image: "https://i.pinimg.com/736x/f5/72/7e/f5727e0f88c271a8ab76b186ba8eef3b.jpg" },
+        { name: "ROSE Lip Balm", category: "Dudak", price: 500, image: "https://i.pinimg.com/736x/34/a2/2d/34a22d6679beaa60f7723d240872d73f.jpg" },
+        ];
+
+        function filtrele() {
+            const kategori = document.getElementById("kategori").value;
+            const fiyatAraligi = document.getElementById("fiyat-araligi").value.split("-");
+            const minFiyat = parseInt(fiyatAraligi[0]);
+            const maxFiyat = parseInt(fiyatAraligi[1]);
+
+            const filtered = products.filter(product => {
+                const kategoriUyum = kategori === "tum" || product.category === kategori;
+                const fiyatUyum = product.price >= minFiyat && product.price <= maxFiyat;
+                return kategoriUyum && fiyatUyum;
+            });
+
+            urunleriGoster(filtered);
+        }
+
+        function urunleriGoster(liste) {
+            const urunListesi = document.getElementById("urun-listesi");
+            urunListesi.innerHTML = liste
+                .map(p => `
+                    <li class="urun">
+                        <img src="${p.image}" alt="${p.name}">
+                        <h3>${p.name}</h3>
+                        <p>Kategori: ${p.category}</p>
+                        <p>Fiyat: ${p.price} TL</p>
+                        <button class="sepete-ekle" onclick="sepeteEkle('${p.name}', ${p.price}, '${p.image}')">Sepete Ekle</button>
+
+                    </li>
+                `)
+                .join("");
+        }
+
+           function sepeteEkle(urunAdi, fiyat, imageUrl) {
+        fetch('/api/add-to-cart', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+                product_name: urunAdi,
+                quantity: 1,
+                unit_price: fiyat,
+                image_url: imageUrl
+            })
+        })
+        .then(res => {
+            if (res.status === 401) {
+                alert("Lütfen giriş yapınız.");
+                window.location.href = "/login";
+            } else {
+                return res.json();
+            }
+        })
+        .then(data => {
+            if (data && data.message) {
+                alert(data.message);
+            }
+        })
+        .catch(err => {
+            console.error("Sepete ekleme hatası:", err);
+            alert("Ürün sepete eklenirken bir hata oluştu.");
+        });
+    }
+
+
+        document.addEventListener("DOMContentLoaded", () => urunleriGoster(products));
+    </script>
+</body>
+</html>

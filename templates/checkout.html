@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ödeme</title>
+    <link href="https://fonts.googleapis.com/css2?family=Didot&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Didot', serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000000;
+            color: #f8f8f8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        form {
+            width: 100%;
+            max-width: 1400px;
+            font-size: 16px;
+            color: #800000;
+        }
+
+        .form-row {
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            margin-top: 30px;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            display: block;
+            color: #f8f8f8;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: none;
+            border-bottom: 2px solid #555;
+            background-color: transparent;
+            color: #f8f8f8;
+            transition: border-bottom-color 0.3s;
+        }
+
+        input:focus, select:focus {
+            border-bottom-color: #800000;
+            outline: none;
+        }
+
+        select {
+            appearance: none;
+            cursor: pointer;
+            border-radius: 0px;
+        }
+
+        select option {
+            background-color: #000000;
+            color: #f8f8f8;
+        }
+
+        button {
+            width: 100%;
+            padding: 20px;
+            background-color: #800000;
+            color: #f8f8f8;
+            border: none;
+            border-radius: 0px;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 30px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #660000;
+        }
+
+        .checkbox-container {
+            display: flex;
+            align-items: center;
+            margin-top: 15px;
+        }
+
+        .checkbox-container input {
+            margin-right: 12px;
+        }
+
+        .checkbox-container label {
+            font-size: 16px;
+            color: #f8f8f8;
+        }
+
+        .footer {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 18px;
+            font-weight: bold;
+            color: #f8f8f8;
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                flex-direction: column;
+                gap: 20px;
+            }
+        }
+    </style>
+    <script>
+        const turkiye = {
+            Adana: ["Aladağ", "Ceyhan", "Çukurova", "Feke", "İmamoğlu", "Karaisalı", "Karataş", "Kozan", "Pozantı", "Saimbeyli", "Sarıçam", "Seyhan", "Tufanbeyli", "Yumurtalık", "Yüreğir"],
+            Adıyaman: ["Merkez", "Besni", "Çelikhan", "Gerger", "Gölbaşı", "Kahta", "Samsat", "Sincik", "Tut"],
+            Afyon: ["Merkez", "Başmakçı", "Bayat", "Çay", "Bolvadin", "Çobanlar", "Dazkırı", "Dinar", "Emirdağ", "Evciler", "Hocalar", "İhsaniye", "İscehisar", "Kızılören", "Sandıklı", "Sinanpaşa", "Şuhut", "Sultandağı"],
+            Ağrı: ["Merkez", "Doğubeyazıt", "Diyadin", "Taşlıçay", "Eleşkirt", "Hamur", "Patnos", "Tutak"],
+            Aksaray: [ "Ağaçören", "Eskil", "Gülağaç", "Güzelyurt", "Merkez", "Ortaköy", "Sarıyahşi" ],
+            Amasya: [ "Göynücek", "Gümüşhacıköy", "Hamamözü", "Merkez", "Merzifon", "Suluova", "Taşova" ],
+            Ankara: [ "Altındağ", "Ayaş", "Bala", "Beypazarı", "Çamlıdere", "Çankaya", "Çubuk", "Elmadağ", "Güdül", "Haymana", "Kalecik", "Kızılcahamam", "Nallıhan", "Polatlı", "Şereflikoçhisar", "Yenimahalle", "Gölbaşı", "Keçiören", "Mamak", "Sincan", "Kazan", "Akyurt", "Etimesgut", "Evren", "Pursaklar" ],
+            Antalya: [ "Akseki", "Alanya", "Elmalı", "Finike", "Gazipaşa", "Gündoğmuş", "Kaş", "Korkuteli", "Kumluca", "Manavgat", "Serik", "Demre", "İbradı", "Kemer", "Aksu", "Döşemealtı", "Kepez", "Konyaaltı", "Muratpaşa" ],
+            Ardahan: [ "Merkez", "Çıldır", "Göle", "Hanak", "Posof", "Damal" ],
+            Artvin: [ "Ardanuç", "Arhavi", "Merkez", "Borçka", "Hopa", "Şavşat", "Yusufeli", "Murgul" ] ,
+            Aydın: [ "Merkez", "Bozdoğan", "Efeler", "Çine", "Germencik", "Karacasu", "Koçarlı", "Kuşadası", "Kuyucak", "Nazilli", "Söke", "Sultanhisar", "Yenipazar", "Buharkent", "İncirliova", "Karpuzlu", "Köşk", "Didim" ],
+            Balıkesir: [ "Altıeylül", "Ayvalık", "Merkez", "Balya", "Bandırma", "Bigadiç", "Burhaniye", "Dursunbey", "Edremit", "Erdek", "Gönen", "Havran", "İvrindi", "Karesi", "Kepsut", "Manyas", "Savaştepe", "Sındırgı", "Gömeç", "Susurluk", "Marmara" ],
+            Bartın: [ "Merkez", "Kurucaşile", "Ulus", "Amasra" ],
+            Batman: [ "Merkez", "Beşiri", "Gercüş", "Kozluk", "Sason", "Hasankeyf" ] ,
+            Bayburt: [ "Merkez", "Aydıntepe", "Demirözü" ] ,
+            Bilecik: [ "Merkez", "Bozüyük", "Gölpazarı", "Osmaneli", "Pazaryeri", "Söğüt", "Yenipazar", "İnhisar" ],
+            Bingöl: [ "Merkez", "Genç", "Karlıova", "Kiğı", "Solhan", "Adaklı", "Yayladere", "Yedisu" ],
+            Bitlis: [ "Adilcevaz", "Ahlat", "Merkez", "Hizan", "Mutki", "Tatvan", "Güroymak" ],
+            Bolu: [ "Merkez", "Gerede", "Göynük", "Kıbrıscık", "Mengen", "Mudurnu", "Seben", "Dörtdivan", "Yeniçağa" ],
+            Burdur: [ "Ağlasun", "Bucak", "Merkez", "Gölhisar", "Tefenni", "Yeşilova", "Karamanlı", "Kemer", "Altınyayla", "Çavdır", "Çeltikçi" ],
+            Bursa: [ "Gemlik", "İnegöl", "İznik", "Karacabey", "Keles", "Mudanya", "Mustafakemalpaşa", "Orhaneli", "Orhangazi", "Yenişehir", "Büyükorhan", "Harmancık", "Nilüfer", "Osmangazi", "Yıldırım", "Gürsu", "Kestel" ],
+            Çanakkale: [ "Ayvacık", "Bayramiç", "Biga", "Bozcaada", "Çan", "Merkez", "Eceabat", "Ezine", "Gelibolu", "Gökçeada", "Lapseki", "Yenice" ] ,
+            Çankırı: [ "Merkez", "Çerkeş", "Eldivan", "Ilgaz", "Kurşunlu", "Orta", "Şabanözü", "Yapraklı", "Atkaracalar", "Kızılırmak", "Bayramören", "Korgun" ],
+            Çorum:  [ "Alaca", "Bayat", "Merkez", "İskilip", "Kargı", "Mecitözü", "Ortaköy", "Osmancık", "Sungurlu", "Boğazkale", "Uğurludağ", "Dodurga", "Laçin", "Oğuzlar" ] ,
+            Denizli: [ "Acıpayam", "Buldan", "Çal", "Çameli", "Çardak", "Çivril", "Merkez", "Merkezefendi", "Pamukkale", "Güney", "Kale", "Sarayköy", "Tavas", "Babadağ", "Bekilli", "Honaz", "Serinhisar", "Baklan", "Beyağaç", "Bozkurt" ],
+            Diyarbakır: [ "Kocaköy", "Çermik", "Çınar", "Çüngüş", "Dicle", "Ergani", "Hani", "Hazro", "Kulp", "Lice", "Silvan", "Eğil", "Bağlar", "Kayapınar", "Sur", "Yenişehir", "Bismil" ],
+            Düzce: [ "Akçakoca", "Merkez", "Yığılca", "Cumayeri", "Gölyaka", "Çilimli", "Gümüşova", "Kaynaşlı" ],
+            Edirne: [ "Merkez", "Enez", "Havsa", "İpsala", "Keşan", "Lalapaşa", "Meriç", "Uzunköprü", "Süloğlu" ] ,
+            Elazığ: [ "Ağın", "Baskil", "Merkez", "Karakoçan", "Keban", "Maden", "Palu", "Sivrice", "Arıcak", "Kovancılar", "Alacakaya" ],
+            Erzincan: [ "Çayırlı", "Merkez", "İliç", "Kemah", "Kemaliye", "Refahiye", "Tercan", "Üzümlü", "Otlukbeli" ] ,
+            Erzurum: [ "Aşkale", "Çat", "Hınıs", "Horasan", "İspir", "Karayazı", "Narman", "Oltu", "Olur", "Pasinler", "Şenkaya", "Tekman", "Tortum", "Karaçoban", "Uzundere", "Pazaryolu", "Köprüköy", "Palandöken", "Yakutiye", "Aziziye" ] ,
+            Eskişehir: [ "Çifteler", "Mahmudiye", "Mihalıççık", "Sarıcakaya", "Seyitgazi", "Sivrihisar", "Alpu", "Beylikova", "İnönü", "Günyüzü", "Han", "Mihalgazi", "Odunpazarı", "Tepebaşı" ],
+            Gaziantep:  [ "Araban", "İslahiye", "Nizip", "Oğuzeli", "Yavuzeli", "Şahinbey", "Şehitkamil", "Karkamış", "Nurdağı" ],
+            Giresun:  [ "Alucra", "Bulancak", "Dereli", "Espiye", "Eynesil", "Merkez", "Görele", "Keşap", "Şebinkarahisar", "Tirebolu", "Piraziz", "Yağlıdere", "Çamoluk", "Çanakçı", "Doğankent", "Güce" ] ,
+            Gümüşhane: [ "Merkez", "Kelkit", "Şiran", "Torul", "Köse", "Kürtün" ] ,
+            Hakkari: [ "Çukurca", "Merkez", "Şemdinli", "Yüksekova" ] ,
+            Hatay: [ "Altınözü", "Arsuz", "Defne", "Dörtyol", "Hassa", "Antakya", "İskenderun", "Kırıkhan", "Payas", "Reyhanlı", "Samandağ", "Yayladağı", "Erzin", "Belen", "Kumlu" ],
+            Iğdır: [ "Aralık", "Merkez", "Tuzluca", "Karakoyunlu" ],
+            Isparta: [ "Atabey", "Eğirdir", "Gelendost", "Merkez", "Keçiborlu", "Senirkent", "Sütçüler", "Şarkikaraağaç", "Uluborlu", "Yalvaç", "Aksu", "Gönen", "Yenişarbademli" ],
+            İstanbul: [ "Adalar", "Bakırköy", "Beşiktaş", "Beykoz", "Beyoğlu", "Çatalca", "Eyüp", "Fatih", "Gaziosmanpaşa", "Kadıköy", "Kartal", "Sarıyer", "Silivri", "Şile", "Şişli", "Üsküdar", "Zeytinburnu", "Büyükçekmece", "Kağıthane", "Küçükçekmece", "Pendik", "Ümraniye", "Bayrampaşa", "Avcılar", "Bağcılar", "Bahçelievler", "Güngören", "Maltepe", "Sultanbeyli", "Tuzla", "Esenler", "Arnavutköy", "Ataşehir", "Başakşehir", "Beylikdüzü", "Çekmeköy", "Esenyurt", "Sancaktepe", "Sultangazi" ],
+            İzmir: [ "Aliağa", "Bayındır", "Bergama", "Bornova", "Çeşme", "Dikili", "Foça", "Karaburun", "Karşıyaka", "Kemalpaşa", "Kınık", "Kiraz", "Menemen", "Ödemiş", "Seferihisar", "Selçuk", "Tire", "Torbalı", "Urla", "Beydağ", "Buca", "Konak", "Menderes", "Balçova", "Çiğli", "Gaziemir", "Narlıdere", "Güzelbahçe", "Bayraklı", "Karabağlar" ],
+            Kahramanmaraş: [ "Afşin", "Andırın", "Dulkadiroğlu", "Onikişubat", "Elbistan", "Göksun", "Merkez", "Pazarcık", "Türkoğlu", "Çağlayancerit", "Ekinözü", "Nurhak" ],
+            Karabük: [ "Eflani", "Eskipazar", "Merkez", "Ovacık", "Safranbolu", "Yenice" ] ,
+            Karaman: [ "Ermenek", "Merkez", "Ayrancı", "Kazımkarabekir", "Başyayla", "Sarıveliler" ],
+            Kars: [ "Arpaçay", "Digor", "Kağızman", "Merkez", "Sarıkamış", "Selim", "Susuz", "Akyaka" ],
+            Kastamonu: [ "Abana", "Araç", "Azdavay", "Bozkurt", "Cide", "Çatalzeytin", "Daday", "Devrekani", "İnebolu", "Merkez", "Küre", "Taşköprü", "Tosya", "İhsangazi", "Pınarbaşı", "Şenpazar", "Ağlı", "Doğanyurt", "Hanönü", "Seydiler" ],
+            Kayseri: [ "Bünyan", "Develi", "Felahiye", "İncesu", "Pınarbaşı", "Sarıoğlan", "Sarız", "Tomarza", "Yahyalı", "Yeşilhisar", "Akkışla", "Talas", "Kocasinan", "Melikgazi", "Hacılar", "Özvatan" ],
+            Kırıkkale: [ "Delice", "Keskin", "Merkez", "Sulakyurt", "Bahşili", "Balışeyh", "Çelebi", "Karakeçili", "Yahşihan" ],
+            Kırklareli: [ "Babaeski", "Demirköy", "Merkez", "Kofçaz", "Lüleburgaz", "Pehlivanköy", "Pınarhisar", "Vize" ],
+            Kırşehir: [ "Çiçekdağı", "Kaman", "Merkez", "Mucur", "Akpınar", "Akçakent", "Boztepe" ],
+            Kilis: [ "Merkez", "Elbeyli", "Musabeyli", "Polateli" ],
+            Kocaeli: [ "Gebze", "Gölcük", "Kandıra", "Karamürsel", "Körfez", "Derince", "Başiskele", "Çayırova", "Darıca", "Dilovası", "İzmit", "Kartepe" ] ,
+            Konya: [ "Akşehir", "Beyşehir", "Bozkır", "Cihanbeyli", "Çumra", "Doğanhisar", "Ereğli", "Hadim", "Ilgın", "Kadınhanı", "Karapınar", "Kulu", "Sarayönü", "Seydişehir", "Yunak", "Akören", "Altınekin", "Derebucak", "Hüyük", "Karatay", "Meram", "Selçuklu", "Taşkent", "Ahırlı", "Çeltik", "Derbent", "Emirgazi", "Güneysınır", "Halkapınar", "Tuzlukçu", "Yalıhüyük" ] ,
+            Kütahya: [ "Altıntaş", "Domaniç", "Emet", "Gediz", "Merkez", "Simav", "Tavşanlı", "Aslanapa", "Dumlupınar", "Hisarcık", "Şaphane", "Çavdarhisar", "Pazarlar" ],
+            Malatya: [ "Akçadağ", "Arapgir", "Arguvan", "Darende", "Doğanşehir", "Hekimhan", "Merkez", "Pütürge", "Yeşilyurt", "Battalgazi", "Doğanyol", "Kale", "Kuluncak", "Yazıhan" ] ,
+            Manisa: [ "Akhisar", "Alaşehir", "Demirci", "Gördes", "Kırkağaç", "Kula", "Merkez", "Salihli", "Sarıgöl", "Saruhanlı", "Selendi", "Soma", "Şehzadeler", "Yunusemre", "Turgutlu", "Ahmetli", "Gölmarmara", "Köprübaşı" ],
+            Mardin: [ "Derik", "Kızıltepe", "Artuklu", "Merkez", "Mazıdağı", "Midyat", "Nusaybin", "Ömerli", "Savur", "Dargeçit", "Yeşilli" ],
+            Mersin: [ "Anamur", "Erdemli", "Gülnar", "Mut", "Silifke", "Tarsus", "Aydıncık", "Bozyazı", "Çamlıyayla", "Akdeniz", "Mezitli", "Toroslar", "Yenişehir" ] ,
+            Muğla: [ "Bodrum", "Datça", "Fethiye", "Köyceğiz", "Marmaris", "Menteşe", "Milas", "Ula", "Yatağan", "Dalaman", "Seydikemer", "Ortaca", "Kavaklıdere" ],
+            Muş: [ "Bulanık", "Malazgirt", "Merkez", "Varto", "Hasköy", "Korkut" ],
+            Nevşehir: [ "Avanos", "Derinkuyu", "Gülşehir", "Hacıbektaş", "Kozaklı", "Merkez", "Ürgüp", "Acıgöl" ],
+            Niğde:  [ "Bor", "Çamardı", "Merkez", "Ulukışla", "Altunhisar", "Çiftlik" ],
+            Ordu:  [ "Akkuş", "Altınordu", "Aybastı", "Fatsa", "Gölköy", "Korgan", "Kumru", "Mesudiye", "Perşembe", "Ulubey", "Ünye", "Gülyalı", "Gürgentepe", "Çamaş", "Çatalpınar", "Çaybaşı", "İkizce", "Kabadüz", "Kabataş" ],
+            Osmaniye: [ "Bahçe", "Kadirli", "Merkez", "Düziçi", "Hasanbeyli", "Sumbas", "Toprakkale" ],
+            Rize: [ "Ardeşen", "Çamlıhemşin", "Çayeli", "Fındıklı", "İkizdere", "Kalkandere", "Pazar", "Merkez", "Güneysu", "Derepazarı", "Hemşin", "İyidere" ],
+            Sakarya: [ "Akyazı", "Geyve", "Hendek", "Karasu", "Kaynarca", "Sapanca", "Kocaali", "Pamukova", "Taraklı", "Ferizli", "Karapürçek", "Söğütlü", "Adapazarı", "Arifiye", "Erenler", "Serdivan" ] ,
+            Samsun: [ "Alaçam", "Bafra", "Çarşamba", "Havza", "Kavak", "Ladik", "Terme", "Vezirköprü", "Asarcık", "Ondokuzmayıs", "Salıpazarı", "Tekkeköy", "Ayvacık", "Yakakent", "Atakum", "Canik", "İlkadım" ] ,
+            Siirt: [ "Baykan", "Eruh", "Kurtalan", "Pervari", "Merkez", "Şirvan", "Tillo" ],
+            Sinop: [ "Ayancık", "Boyabat", "Durağan", "Erfelek", "Gerze", "Merkez", "Türkeli", "Dikmen", "Saraydüzü" ],
+            Sivas: [ "Divriği", "Gemerek", "Gürün", "Hafik", "İmranlı", "Kangal", "Koyulhisar", "Merkez", "Suşehri", "Şarkışla", "Yıldızeli", "Zara", "Akıncılar", "Altınyayla", "Doğanşar", "Gölova", "Ulaş" ] ,
+            Şanlıurfa: [ "Akçakale", "Birecik", "Bozova", "Ceylanpınar", "Eyyübiye", "Halfeti", "Haliliye", "Hilvan", "Karaköprü", "Siverek", "Suruç", "Viranşehir", "Harran" ],
+            Şırnak: [ "Beytüşşebap", "Cizre", "İdil", "Silopi", "Merkez", "Uludere", "Güçlükonak" ] ,
+            Tekirdağ: [ "Çerkezköy", "Çorlu", "Ergene", "Hayrabolu", "Malkara", "Muratlı", "Saray", "Süleymanpaşa", "Kapaklı", "Şarköy", "Marmaraereğlisi" ],
+            Tokat: [ "Almus", "Artova", "Erbaa", "Niksar", "Reşadiye", "Merkez", "Turhal", "Zile", "Pazar", "Yeşilyurt", "Başçiftlik", "Sulusaray" ],
+            Trabzon: [ "Akçaabat", "Araklı", "Arsin", "Çaykara", "Maçka", "Of", "Ortahisar", "Sürmene", "Tonya", "Vakfıkebir", "Yomra", "Beşikdüzü", "Şalpazarı", "Çarşıbaşı", "Dernekpazarı", "Düzköy", "Hayrat", "Köprübaşı" ],
+            Tunceli: [ "Çemişgezek", "Hozat", "Mazgirt", "Nazımiye", "Ovacık", "Pertek", "Pülümür", "Merkez" ] ,
+            Uşak: [ "Banaz", "Eşme", "Karahallı", "Sivaslı", "Ulubey", "Merkez" ],
+            Van: [ "Başkale", "Çatak", "Erciş", "Gevaş", "Gürpınar", "İpekyolu", "Muradiye", "Özalp", "Tuşba", "Bahçesaray", "Çaldıran", "Edremit", "Saray" ] ,
+            Yalova: [ "Merkez", "Altınova", "Armutlu", "Çınarcık", "Çiftlikköy", "Termal" ],
+            Yozgat: [ "Akdağmadeni", "Boğazlıyan", "Çayıralan", "Çekerek", "Sarıkaya", "Sorgun", "Şefaatli", "Yerköy", "Merkez", "Aydıncık", "Çandır", "Kadışehri", "Saraykent", "Yenifakılı" ],
+            Zonguldak:  [ "Çaycuma", "Devrek", "Ereğli", "Merkez", "Alaplı", "Gökçebey" ]
+        };
+
+        const iller = { Türkiye: turkiye };
+
+        function ilceListesiGuncelle() {
+            const sehir = document.getElementById("sehir").value;
+            const ilceDropdown = document.getElementById("ilce");
+            const ulke = document.getElementById("ulke").value;
+
+            ilceDropdown.innerHTML = iller[ulke][sehir].sort().map(ilce => `<option value="${ilce}">${ilce}</option>`).join("");
+        }
+
+        function sehirListesiGuncelle() {
+            const ulke = document.getElementById("ulke").value;
+            const sehirDropdown = document.getElementById("sehir");
+
+            sehirDropdown.innerHTML = Object.keys(iller[ulke])
+                .sort()
+                .map(sehir => `<option value="${sehir}">${sehir}</option>`)
+                .join("");
+
+            ilceListesiGuncelle();
+        }
+
+        function odemeYap(event) {
+            event.preventDefault();
+
+            const kartNo = document.getElementById("kart-no").value;
+            const cvv = document.getElementById("cvv").value;
+            const kartSahibi = document.getElementById("kart-sahibi").value;
+            const sonKullanmaTarihi = document.getElementById("son-kullanma").value;
+
+            if (kartNo.length !== 16) {
+                alert("Kart numarası 16 haneli olmalıdır.");
+                return;
+            }
+
+            if (cvv.length !== 3) {
+                alert("CVV 3 haneli olmalıdır.");
+                return;
+            }
+
+            if (kartSahibi.trim() === "") {
+                alert("Kart sahibi adı boş olamaz.");
+                return;
+            }
+
+            if (!sonKullanmaTarihi) {
+                alert("Son kullanma tarihi boş olamaz.");
+                return;
+            }
+
+            alert("Ödeme başarılı!");
+            window.location.href = "thank-you.html";
+        }
+
+        document.addEventListener("DOMContentLoaded", sehirListesiGuncelle);
+    </script>
+</head>
+<body>
+    <form method="POST" action="/odeme">
+        <h2>Adres Bilgileri</h2>
+        <div class="form-row">
+            <label for="ulke">Ülke:</label>
+            <select id="ulke" name="ulke" onchange="sehirListesiGuncelle()" required>
+                <option value="Türkiye">Türkiye</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label for="sehir">Şehir:</label>
+            <select id="sehir" name="sehir" onchange="ilceListesiGuncelle()" required></select>
+        </div>
+
+        <div class="form-row">
+            <label for="ilce">İlçe:</label>
+            <select id="ilce" name="ilce" required></select>
+        </div>
+
+        <div class="form-row">
+            <label for="adres">Adres:</label>
+            <input type="text" id="adres" name="adres" required>
+        </div>
+
+        <div style="height: 40px;"></div> <!-- Bölümler arası boşluk -->
+
+        <h2>Ödeme Bilgileri</h2>
+        <div class="form-row">
+            <label for="kart-sahibi">Kart Sahibi Adı:</label>
+            <input type="text" id="kart-sahibi" name="kart-sahibi" required>
+        </div>
+
+        <div class="form-row">
+            <label for="kart-no">Kart Numarası:</label>
+            <input type="text" id="kart-no" maxlength="16" required>
+        </div>
+
+        <div class="form-row">
+            <label for="son-kullanma">Son Kullanma Tarihi:</label>
+            <input type="month" id="son-kullanma" name="son-kullanma" required>
+        </div>
+
+        <div class="form-row">
+            <label for="cvv">CVV:</label>
+            <input type="password" id="cvv" maxlength="3" required>
+        </div>
+
+        <button type="submit">Ödemeyi Tamamla</button>
+    </form>
+</body>
+</html>

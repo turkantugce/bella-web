@@ -1,0 +1,1076 @@
+2025-05-19 20:11:04,829 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:11:04,829 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:11:26,184 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:11:26,184 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:12:12,381 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:12:12,381 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:15:21,406 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:15:21,406 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:18:25,967 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:18:25,967 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:18:41,343 [INFO] 127.0.0.1 - - [19/May/2025 20:18:41] "GET / HTTP/1.1" 200 -
+2025-05-19 20:18:41,396 [INFO] 127.0.0.1 - - [19/May/2025 20:18:41] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-19 20:18:41,765 [INFO] 127.0.0.1 - - [19/May/2025 20:18:41] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 20:18:48,647 [INFO] 127.0.0.1 - - [19/May/2025 20:18:48] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:20:38,145 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:20:38,145 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:21:04,308 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:21:04,308 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:23:45,079 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 20:23:45,079 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 20:23:48,193 [INFO] 127.0.0.1 - - [19/May/2025 20:23:48] "GET / HTTP/1.1" 200 -
+2025-05-19 20:23:48,242 [INFO] 127.0.0.1 - - [19/May/2025 20:23:48] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-19 20:23:49,553 [INFO] 127.0.0.1 - - [19/May/2025 20:23:49] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:23:52,060 [INFO] 127.0.0.1 - - [19/May/2025 20:23:52] "GET /login HTTP/1.1" 200 -
+2025-05-19 20:24:01,753 [WARNING] Baþarýsýz giriþ denemesi: asdasd@gmail.com
+2025-05-19 20:24:01,754 [INFO] 127.0.0.1 - - [19/May/2025 20:24:01] "POST /login HTTP/1.1" 200 -
+2025-05-19 20:24:09,928 [INFO] Baþarýlý giriþ: asdasd@g.c
+2025-05-19 20:24:09,929 [INFO] 127.0.0.1 - - [19/May/2025 20:24:09] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-19 20:24:09,934 [INFO] 127.0.0.1 - - [19/May/2025 20:24:09] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:24:17,017 [INFO] 127.0.0.1 - - [19/May/2025 20:24:17] "GET /cart HTTP/1.1" 200 -
+2025-05-19 20:24:21,269 [INFO] 127.0.0.1 - - [19/May/2025 20:24:21] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:24:22,971 [INFO] Sepete ürün eklendi: The Ordinary Peeling Solution
+2025-05-19 20:24:22,971 [INFO] 127.0.0.1 - - [19/May/2025 20:24:22] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-19 20:24:24,734 [INFO] 127.0.0.1 - - [19/May/2025 20:24:24] "GET /cart HTTP/1.1" 200 -
+2025-05-19 20:24:27,550 [INFO] Sepetten ürün silindi: The Ordinary Peeling Solution
+2025-05-19 20:24:27,550 [INFO] 127.0.0.1 - - [19/May/2025 20:24:27] "[32mPOST /remove-from-cart HTTP/1.1[0m" 302 -
+2025-05-19 20:24:27,555 [INFO] 127.0.0.1 - - [19/May/2025 20:24:27] "GET /cart HTTP/1.1" 200 -
+2025-05-19 20:24:29,358 [INFO] 127.0.0.1 - - [19/May/2025 20:24:29] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:24:30,445 [INFO] Sepete ürün eklendi: The Ordinary Peeling Solution
+2025-05-19 20:24:30,445 [INFO] 127.0.0.1 - - [19/May/2025 20:24:30] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-19 20:24:32,315 [INFO] Sepete ürün eklendi: The Ordinary Peeling Solution
+2025-05-19 20:24:32,315 [INFO] 127.0.0.1 - - [19/May/2025 20:24:32] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-19 20:24:34,006 [INFO] Sepete ürün eklendi: CHARONIKA Body Wash
+2025-05-19 20:24:34,007 [INFO] 127.0.0.1 - - [19/May/2025 20:24:34] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-19 20:24:35,965 [INFO] 127.0.0.1 - - [19/May/2025 20:24:35] "GET /cart HTTP/1.1" 200 -
+2025-05-19 20:24:38,468 [INFO] Sipariþ tamamlandý. Sipariþ No: 9
+2025-05-19 20:24:38,468 [INFO] 127.0.0.1 - - [19/May/2025 20:24:38] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-19 20:24:38,485 [INFO] 127.0.0.1 - - [19/May/2025 20:24:38] "GET /tesekkur?siparis_no=9 HTTP/1.1" 200 -
+2025-05-19 20:24:38,509 [INFO] 127.0.0.1 - - [19/May/2025 20:24:38] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-19 20:25:01,535 [INFO] 127.0.0.1 - - [19/May/2025 20:25:01] "GET / HTTP/1.1" 200 -
+2025-05-19 20:25:01,553 [INFO] 127.0.0.1 - - [19/May/2025 20:25:01] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-19 20:25:04,438 [INFO] 127.0.0.1 - - [19/May/2025 20:25:04] "GET /products HTTP/1.1" 200 -
+2025-05-19 20:25:05,719 [INFO] 127.0.0.1 - - [19/May/2025 20:25:05] "[32mPOST /logout HTTP/1.1[0m" 302 -
+2025-05-19 20:25:05,723 [INFO] 127.0.0.1 - - [19/May/2025 20:25:05] "GET / HTTP/1.1" 200 -
+2025-05-19 20:25:05,740 [INFO] 127.0.0.1 - - [19/May/2025 20:25:05] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-19 20:25:06,798 [INFO] 127.0.0.1 - - [19/May/2025 20:25:06] "GET /login HTTP/1.1" 200 -
+2025-05-19 20:25:13,440 [INFO] 127.0.0.1 - - [19/May/2025 20:25:13] "GET /products HTTP/1.1" 200 -
+2025-05-19 21:00:53,058 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 21:00:53,058 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 21:00:53,061 [INFO]  * Restarting with stat
+2025-05-19 21:00:53,691 [WARNING]  * Debugger is active!
+2025-05-19 21:00:53,695 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:01:42,813 [INFO] 127.0.0.1 - - [19/May/2025 21:01:42] "GET / HTTP/1.1" 200 -
+2025-05-19 21:01:42,964 [INFO] 127.0.0.1 - - [19/May/2025 21:01:42] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-19 21:01:43,192 [INFO] 127.0.0.1 - - [19/May/2025 21:01:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 21:01:43,335 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:01:43,411 [INFO]  * Restarting with stat
+2025-05-19 21:01:44,059 [WARNING]  * Debugger is active!
+2025-05-19 21:01:44,062 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:02:58,631 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:02:58,699 [INFO]  * Restarting with stat
+2025-05-19 21:02:59,313 [WARNING]  * Debugger is active!
+2025-05-19 21:02:59,316 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:03:00,441 [INFO] 127.0.0.1 - - [19/May/2025 21:03:00] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:03:56,328 [INFO] 127.0.0.1 - - [19/May/2025 21:03:56] "GET /login HTTP/1.1" 200 -
+2025-05-19 21:03:56,351 [INFO] 127.0.0.1 - - [19/May/2025 21:03:56] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:03:56,365 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:03:56,456 [INFO]  * Restarting with stat
+2025-05-19 21:03:57,358 [WARNING]  * Debugger is active!
+2025-05-19 21:03:57,361 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:04:54,424 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:04:54,539 [INFO]  * Restarting with stat
+2025-05-19 21:04:55,136 [WARNING]  * Debugger is active!
+2025-05-19 21:04:55,139 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:05:36,492 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:05:36,557 [INFO]  * Restarting with stat
+2025-05-19 21:05:37,187 [WARNING]  * Debugger is active!
+2025-05-19 21:05:37,190 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:05:45,016 [INFO] Baþarýlý giriþ: asdasd@g.c
+2025-05-19 21:05:45,017 [INFO] 127.0.0.1 - - [19/May/2025 21:05:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-19 21:05:45,054 [INFO] 127.0.0.1 - - [19/May/2025 21:05:45] "GET /products HTTP/1.1" 200 -
+2025-05-19 21:05:45,074 [INFO] 127.0.0.1 - - [19/May/2025 21:05:45] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:37:09,095 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 21:37:09,095 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 21:37:09,097 [INFO]  * Restarting with stat
+2025-05-19 21:37:09,708 [WARNING]  * Debugger is active!
+2025-05-19 21:37:09,711 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:55:32,487 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 21:55:32,569 [INFO]  * Restarting with stat
+2025-05-19 21:55:33,229 [WARNING]  * Debugger is active!
+2025-05-19 21:55:33,232 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 21:55:43,345 [INFO] 127.0.0.1 - - [19/May/2025 21:55:43] "GET / HTTP/1.1" 200 -
+2025-05-19 21:55:43,424 [INFO] 127.0.0.1 - - [19/May/2025 21:55:43] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 21:55:43,728 [INFO] 127.0.0.1 - - [19/May/2025 21:55:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 21:55:43,857 [INFO] 127.0.0.1 - - [19/May/2025 21:55:43] "GET /products HTTP/1.1" 200 -
+2025-05-19 21:55:52,354 [INFO] 127.0.0.1 - - [19/May/2025 21:55:52] "GET / HTTP/1.1" 200 -
+2025-05-19 21:55:52,372 [INFO] 127.0.0.1 - - [19/May/2025 21:55:52] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 21:55:52,747 [INFO] 127.0.0.1 - - [19/May/2025 21:55:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 21:55:52,816 [INFO] 127.0.0.1 - - [19/May/2025 21:55:52] "GET /products HTTP/1.1" 200 -
+2025-05-19 21:56:55,900 [INFO] 127.0.0.1 - - [19/May/2025 21:56:55] "GET /login HTTP/1.1" 200 -
+2025-05-19 21:56:55,920 [INFO] 127.0.0.1 - - [19/May/2025 21:56:55] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:56:57,951 [INFO] 127.0.0.1 - - [19/May/2025 21:56:57] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:56:58,741 [INFO] 127.0.0.1 - - [19/May/2025 21:56:58] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 21:56:58,754 [INFO] 127.0.0.1 - - [19/May/2025 21:56:58] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 22:00:55,407 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 22:00:55,498 [INFO]  * Restarting with stat
+2025-05-19 22:00:56,151 [WARNING]  * Debugger is active!
+2025-05-19 22:00:56,155 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 22:02:09,584 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 22:02:09,585 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 22:02:09,587 [INFO]  * Restarting with stat
+2025-05-19 22:02:10,233 [WARNING]  * Debugger is active!
+2025-05-19 22:02:10,237 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 22:02:20,346 [INFO] 127.0.0.1 - - [19/May/2025 22:02:20] "GET / HTTP/1.1" 200 -
+2025-05-19 22:02:20,413 [INFO] 127.0.0.1 - - [19/May/2025 22:02:20] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 22:02:20,737 [INFO] 127.0.0.1 - - [19/May/2025 22:02:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 22:02:20,815 [INFO] 127.0.0.1 - - [19/May/2025 22:02:20] "GET /products HTTP/1.1" 200 -
+2025-05-19 22:02:25,372 [INFO] 127.0.0.1 - - [19/May/2025 22:02:25] "GET / HTTP/1.1" 200 -
+2025-05-19 22:02:25,388 [INFO] 127.0.0.1 - - [19/May/2025 22:02:25] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 22:02:25,681 [INFO] 127.0.0.1 - - [19/May/2025 22:02:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 22:02:25,821 [INFO] 127.0.0.1 - - [19/May/2025 22:02:25] "GET /products HTTP/1.1" 200 -
+2025-05-19 22:05:06,988 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 22:05:07,065 [INFO]  * Restarting with stat
+2025-05-19 22:05:07,723 [WARNING]  * Debugger is active!
+2025-05-19 22:05:07,727 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 22:05:13,312 [INFO] Baþarýlý giriþ: asdasd@g.c
+2025-05-19 22:05:13,313 [INFO] 127.0.0.1 - - [19/May/2025 22:05:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-19 22:05:13,321 [INFO] 127.0.0.1 - - [19/May/2025 22:05:13] "GET /products HTTP/1.1" 200 -
+2025-05-19 22:05:13,339 [INFO] 127.0.0.1 - - [19/May/2025 22:05:13] "[33mGET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1[0m" 404 -
+2025-05-19 22:07:09,611 [INFO]  * Detected change in 'C:\\Users\\Casper\\Desktop\\okul\\3. sinif\\2.donem\\yazilimkalite\\Test2\\Test2\\test_shopping_skin.py', reloading
+2025-05-19 22:07:09,708 [INFO]  * Restarting with stat
+2025-05-19 22:07:10,428 [WARNING]  * Debugger is active!
+2025-05-19 22:07:10,432 [INFO]  * Debugger PIN: 573-891-159
+2025-05-19 22:07:21,477 [INFO] 127.0.0.1 - - [19/May/2025 22:07:21] "GET / HTTP/1.1" 200 -
+2025-05-19 22:07:21,547 [INFO] 127.0.0.1 - - [19/May/2025 22:07:21] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 22:07:21,877 [INFO] 127.0.0.1 - - [19/May/2025 22:07:21] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 22:07:22,184 [INFO] 127.0.0.1 - - [19/May/2025 22:07:22] "GET /products HTTP/1.1" 200 -
+2025-05-19 22:07:26,855 [INFO] 127.0.0.1 - - [19/May/2025 22:07:26] "GET / HTTP/1.1" 200 -
+2025-05-19 22:07:26,868 [INFO] 127.0.0.1 - - [19/May/2025 22:07:26] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 22:07:27,188 [INFO] 127.0.0.1 - - [19/May/2025 22:07:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 22:07:27,430 [INFO] 127.0.0.1 - - [19/May/2025 22:07:27] "GET /products HTTP/1.1" 200 -
+2025-05-19 23:41:25,429 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-19 23:41:25,430 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-19 23:41:25,431 [INFO]  * Restarting with stat
+2025-05-19 23:41:25,662 [WARNING]  * Debugger is active!
+2025-05-19 23:41:25,667 [INFO]  * Debugger PIN: 379-842-519
+2025-05-19 23:41:32,948 [INFO] 127.0.0.1 - - [19/May/2025 23:41:32] "GET / HTTP/1.1" 200 -
+2025-05-19 23:41:33,004 [INFO] 127.0.0.1 - - [19/May/2025 23:41:33] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 23:41:33,274 [INFO] 127.0.0.1 - - [19/May/2025 23:41:33] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 23:42:38,754 [INFO] 127.0.0.1 - - [19/May/2025 23:42:38] "GET / HTTP/1.1" 200 -
+2025-05-19 23:42:38,774 [INFO] 127.0.0.1 - - [19/May/2025 23:42:38] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 23:42:39,005 [INFO] 127.0.0.1 - - [19/May/2025 23:42:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 23:42:39,279 [INFO] 127.0.0.1 - - [19/May/2025 23:42:39] "GET /personal HTTP/1.1" 200 -
+2025-05-19 23:42:46,982 [INFO] 127.0.0.1 - - [19/May/2025 23:42:46] "GET / HTTP/1.1" 200 -
+2025-05-19 23:42:46,991 [INFO] 127.0.0.1 - - [19/May/2025 23:42:46] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 23:42:47,235 [INFO] 127.0.0.1 - - [19/May/2025 23:42:47] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 23:42:47,584 [INFO] 127.0.0.1 - - [19/May/2025 23:42:47] "GET /personal HTTP/1.1" 200 -
+2025-05-19 23:43:54,258 [INFO] 127.0.0.1 - - [19/May/2025 23:43:54] "GET /products HTTP/1.1" 200 -
+2025-05-19 23:47:23,742 [INFO] 127.0.0.1 - - [19/May/2025 23:47:23] "GET / HTTP/1.1" 200 -
+2025-05-19 23:47:23,757 [INFO] 127.0.0.1 - - [19/May/2025 23:47:23] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 23:47:23,995 [INFO] 127.0.0.1 - - [19/May/2025 23:47:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 23:47:24,344 [INFO] 127.0.0.1 - - [19/May/2025 23:47:24] "GET /personal HTTP/1.1" 200 -
+2025-05-19 23:47:24,789 [INFO] Yeni kullanýcý kaydedildi: testuser1747687644@example.com
+2025-05-19 23:47:24,790 [INFO] 127.0.0.1 - - [19/May/2025 23:47:24] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-19 23:47:24,804 [INFO] 127.0.0.1 - - [19/May/2025 23:47:24] "GET /login HTTP/1.1" 200 -
+2025-05-19 23:47:25,511 [INFO] Baþarýlý giriþ: testuser1747687644@example.com
+2025-05-19 23:47:25,512 [INFO] 127.0.0.1 - - [19/May/2025 23:47:25] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-19 23:47:25,514 [INFO] 127.0.0.1 - - [19/May/2025 23:47:25] "GET /products HTTP/1.1" 200 -
+2025-05-19 23:47:26,357 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-19 23:47:26,357 [INFO] 127.0.0.1 - - [19/May/2025 23:47:26] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-19 23:47:30,125 [INFO] 127.0.0.1 - - [19/May/2025 23:47:30] "GET / HTTP/1.1" 200 -
+2025-05-19 23:47:30,131 [INFO] 127.0.0.1 - - [19/May/2025 23:47:30] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-19 23:47:30,375 [INFO] 127.0.0.1 - - [19/May/2025 23:47:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-19 23:47:30,693 [INFO] 127.0.0.1 - - [19/May/2025 23:47:30] "GET /personal HTTP/1.1" 200 -
+2025-05-19 23:47:31,070 [INFO] Yeni kullanýcý kaydedildi: testuser1747687650@example.com
+2025-05-19 23:47:31,070 [INFO] 127.0.0.1 - - [19/May/2025 23:47:31] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-19 23:47:31,073 [INFO] 127.0.0.1 - - [19/May/2025 23:47:31] "GET /login HTTP/1.1" 200 -
+2025-05-19 23:47:31,753 [INFO] Baþarýlý giriþ: testuser1747687650@example.com
+2025-05-19 23:47:31,753 [INFO] 127.0.0.1 - - [19/May/2025 23:47:31] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-19 23:47:31,756 [INFO] 127.0.0.1 - - [19/May/2025 23:47:31] "GET /products HTTP/1.1" 200 -
+2025-05-19 23:47:32,671 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-19 23:47:32,672 [INFO] 127.0.0.1 - - [19/May/2025 23:47:32] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:08:39,334 [INFO] 127.0.0.1 - - [20/May/2025 00:08:39] "GET / HTTP/1.1" 200 -
+2025-05-20 00:08:39,339 [INFO] 127.0.0.1 - - [20/May/2025 00:08:39] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:08:39,580 [INFO] 127.0.0.1 - - [20/May/2025 00:08:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:08:39,884 [INFO] 127.0.0.1 - - [20/May/2025 00:08:39] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:08:40,324 [INFO] Yeni kullanýcý kaydedildi: testuser1747688920@example.com
+2025-05-20 00:08:40,324 [INFO] 127.0.0.1 - - [20/May/2025 00:08:40] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:08:40,327 [INFO] 127.0.0.1 - - [20/May/2025 00:08:40] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:08:41,023 [INFO] Baþarýlý giriþ: testuser1747688920@example.com
+2025-05-20 00:08:41,023 [INFO] 127.0.0.1 - - [20/May/2025 00:08:41] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:08:41,026 [INFO] 127.0.0.1 - - [20/May/2025 00:08:41] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:08:42,086 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:08:42,087 [INFO] 127.0.0.1 - - [20/May/2025 00:08:42] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:08:44,170 [INFO] 127.0.0.1 - - [20/May/2025 00:08:44] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:08:44,222 [INFO] Sipariþ tamamlandý. Sipariþ No: 10
+2025-05-20 00:08:44,222 [INFO] 127.0.0.1 - - [20/May/2025 00:08:44] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:08:44,361 [INFO] 127.0.0.1 - - [20/May/2025 00:08:44] "GET /tesekkur?siparis_no=10 HTTP/1.1" 200 -
+2025-05-20 00:08:44,678 [INFO] 127.0.0.1 - - [20/May/2025 00:08:44] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:08:59,898 [INFO] 127.0.0.1 - - [20/May/2025 00:08:59] "GET / HTTP/1.1" 200 -
+2025-05-20 00:08:59,902 [INFO] 127.0.0.1 - - [20/May/2025 00:08:59] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:09:00,149 [INFO] 127.0.0.1 - - [20/May/2025 00:09:00] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:09:00,527 [INFO] Yeni kullanýcý kaydedildi: testuser1747688940@example.com
+2025-05-20 00:09:00,528 [INFO] 127.0.0.1 - - [20/May/2025 00:09:00] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:09:00,746 [INFO] 127.0.0.1 - - [20/May/2025 00:09:00] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:09:00,843 [INFO] 127.0.0.1 - - [20/May/2025 00:09:00] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:09:01,237 [INFO] Baþarýlý giriþ: testuser1747688940@example.com
+2025-05-20 00:09:01,238 [INFO] 127.0.0.1 - - [20/May/2025 00:09:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:09:01,397 [INFO] 127.0.0.1 - - [20/May/2025 00:09:01] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:09:01,419 [INFO] 127.0.0.1 - - [20/May/2025 00:09:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:09:01,544 [INFO] 127.0.0.1 - - [20/May/2025 00:09:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:09:01,950 [INFO] 127.0.0.1 - - [20/May/2025 00:09:01] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:09:02,577 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:09:02,578 [INFO] 127.0.0.1 - - [20/May/2025 00:09:02] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:09:04,145 [INFO] 127.0.0.1 - - [20/May/2025 00:09:04] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:09:04,450 [INFO] Sipariþ tamamlandý. Sipariþ No: 11
+2025-05-20 00:09:04,451 [INFO] 127.0.0.1 - - [20/May/2025 00:09:04] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:09:04,547 [INFO] 127.0.0.1 - - [20/May/2025 00:09:04] "GET /tesekkur?siparis_no=11 HTTP/1.1" 200 -
+2025-05-20 00:09:04,863 [INFO] 127.0.0.1 - - [20/May/2025 00:09:04] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:17:29,973 [INFO] 127.0.0.1 - - [20/May/2025 00:17:29] "GET / HTTP/1.1" 200 -
+2025-05-20 00:17:29,983 [INFO] 127.0.0.1 - - [20/May/2025 00:17:29] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:17:30,245 [INFO] 127.0.0.1 - - [20/May/2025 00:17:30] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:17:30,580 [INFO] 127.0.0.1 - - [20/May/2025 00:17:30] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:17:34,306 [INFO] Yeni kullanýcý kaydedildi: testuser1747689452@example.com
+2025-05-20 00:17:34,307 [INFO] 127.0.0.1 - - [20/May/2025 00:17:34] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:17:34,309 [INFO] 127.0.0.1 - - [20/May/2025 00:17:34] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:17:35,495 [INFO] Baþarýlý giriþ: testuser1747689452@example.com
+2025-05-20 00:17:35,495 [INFO] 127.0.0.1 - - [20/May/2025 00:17:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:17:35,498 [INFO] 127.0.0.1 - - [20/May/2025 00:17:35] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:17:39,686 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:17:39,687 [INFO] 127.0.0.1 - - [20/May/2025 00:17:39] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:17:41,662 [INFO] 127.0.0.1 - - [20/May/2025 00:17:41] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:17:43,059 [INFO] Sipariþ tamamlandý. Sipariþ No: 12
+2025-05-20 00:17:43,059 [INFO] 127.0.0.1 - - [20/May/2025 00:17:43] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:17:43,061 [INFO] 127.0.0.1 - - [20/May/2025 00:17:43] "GET /tesekkur?siparis_no=12 HTTP/1.1" 200 -
+2025-05-20 00:17:43,379 [INFO] 127.0.0.1 - - [20/May/2025 00:17:43] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:18:02,230 [INFO] 127.0.0.1 - - [20/May/2025 00:18:02] "GET / HTTP/1.1" 200 -
+2025-05-20 00:18:02,235 [INFO] 127.0.0.1 - - [20/May/2025 00:18:02] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:18:02,480 [INFO] 127.0.0.1 - - [20/May/2025 00:18:02] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:18:02,787 [INFO] 127.0.0.1 - - [20/May/2025 00:18:02] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:18:03,102 [INFO] 127.0.0.1 - - [20/May/2025 00:18:03] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:18:06,160 [INFO] Yeni kullanýcý kaydedildi: testuser1747689484@example.com
+2025-05-20 00:18:06,160 [INFO] 127.0.0.1 - - [20/May/2025 00:18:06] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:18:06,399 [INFO] 127.0.0.1 - - [20/May/2025 00:18:06] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:18:07,807 [INFO] Baþarýlý giriþ: testuser1747689484@example.com
+2025-05-20 00:18:07,808 [INFO] 127.0.0.1 - - [20/May/2025 00:18:07] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:18:07,810 [INFO] 127.0.0.1 - - [20/May/2025 00:18:07] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:18:11,475 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:18:11,475 [INFO] 127.0.0.1 - - [20/May/2025 00:18:11] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:18:13,467 [INFO] 127.0.0.1 - - [20/May/2025 00:18:13] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:18:15,469 [INFO] Sipariþ tamamlandý. Sipariþ No: 13
+2025-05-20 00:18:15,470 [INFO] 127.0.0.1 - - [20/May/2025 00:18:15] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:18:15,473 [INFO] 127.0.0.1 - - [20/May/2025 00:18:15] "GET /tesekkur?siparis_no=13 HTTP/1.1" 200 -
+2025-05-20 00:18:15,783 [INFO] 127.0.0.1 - - [20/May/2025 00:18:15] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:31:13,106 [INFO] 127.0.0.1 - - [20/May/2025 00:31:13] "GET / HTTP/1.1" 200 -
+2025-05-20 00:31:13,113 [INFO] 127.0.0.1 - - [20/May/2025 00:31:13] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:31:13,354 [INFO] 127.0.0.1 - - [20/May/2025 00:31:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:31:13,667 [INFO] 127.0.0.1 - - [20/May/2025 00:31:13] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:31:17,917 [INFO] Yeni kullanýcý kaydedildi: testuser1747690276@example.com
+2025-05-20 00:31:17,917 [INFO] 127.0.0.1 - - [20/May/2025 00:31:17] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:31:17,920 [INFO] 127.0.0.1 - - [20/May/2025 00:31:17] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:31:19,380 [INFO] Baþarýlý giriþ: testuser1747690276@example.com
+2025-05-20 00:31:19,380 [INFO] 127.0.0.1 - - [20/May/2025 00:31:19] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:31:19,384 [INFO] 127.0.0.1 - - [20/May/2025 00:31:19] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:31:23,615 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:31:23,616 [INFO] 127.0.0.1 - - [20/May/2025 00:31:23] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:31:25,584 [INFO] 127.0.0.1 - - [20/May/2025 00:31:25] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:31:27,648 [INFO] Sipariþ tamamlandý. Sipariþ No: 14
+2025-05-20 00:31:27,649 [INFO] 127.0.0.1 - - [20/May/2025 00:31:27] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:31:27,652 [INFO] 127.0.0.1 - - [20/May/2025 00:31:27] "GET /tesekkur?siparis_no=14 HTTP/1.1" 200 -
+2025-05-20 00:31:27,967 [INFO] 127.0.0.1 - - [20/May/2025 00:31:27] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:31:46,718 [INFO] 127.0.0.1 - - [20/May/2025 00:31:46] "GET / HTTP/1.1" 200 -
+2025-05-20 00:31:46,723 [INFO] 127.0.0.1 - - [20/May/2025 00:31:46] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:31:46,969 [INFO] 127.0.0.1 - - [20/May/2025 00:31:46] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:31:47,284 [INFO] 127.0.0.1 - - [20/May/2025 00:31:47] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:31:50,586 [INFO] Yeni kullanýcý kaydedildi: testuser1747690308@example.com
+2025-05-20 00:31:50,586 [INFO] 127.0.0.1 - - [20/May/2025 00:31:50] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:31:50,588 [INFO] 127.0.0.1 - - [20/May/2025 00:31:50] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:31:52,128 [INFO] Baþarýlý giriþ: testuser1747690308@example.com
+2025-05-20 00:31:52,129 [INFO] 127.0.0.1 - - [20/May/2025 00:31:52] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:31:52,131 [INFO] 127.0.0.1 - - [20/May/2025 00:31:52] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:31:56,849 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:31:56,850 [INFO] 127.0.0.1 - - [20/May/2025 00:31:56] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:31:58,821 [INFO] 127.0.0.1 - - [20/May/2025 00:31:58] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:31:59,923 [INFO] Sipariþ tamamlandý. Sipariþ No: 15
+2025-05-20 00:31:59,923 [INFO] 127.0.0.1 - - [20/May/2025 00:31:59] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:31:59,926 [INFO] 127.0.0.1 - - [20/May/2025 00:31:59] "GET /tesekkur?siparis_no=15 HTTP/1.1" 200 -
+2025-05-20 00:32:00,249 [INFO] 127.0.0.1 - - [20/May/2025 00:32:00] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:35:08,627 [INFO] 127.0.0.1 - - [20/May/2025 00:35:08] "GET / HTTP/1.1" 200 -
+2025-05-20 00:35:08,632 [INFO] 127.0.0.1 - - [20/May/2025 00:35:08] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:35:08,875 [INFO] 127.0.0.1 - - [20/May/2025 00:35:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:35:09,211 [INFO] 127.0.0.1 - - [20/May/2025 00:35:09] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:35:12,574 [INFO] Yeni kullanýcý kaydedildi: testuser1747690510@example.com
+2025-05-20 00:35:12,575 [INFO] 127.0.0.1 - - [20/May/2025 00:35:12] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:35:12,577 [INFO] 127.0.0.1 - - [20/May/2025 00:35:12] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:35:13,959 [INFO] Baþarýlý giriþ: testuser1747690510@example.com
+2025-05-20 00:35:13,960 [INFO] 127.0.0.1 - - [20/May/2025 00:35:13] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:35:13,962 [INFO] 127.0.0.1 - - [20/May/2025 00:35:13] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:35:17,166 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:35:17,166 [INFO] 127.0.0.1 - - [20/May/2025 00:35:17] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:35:18,809 [INFO] 127.0.0.1 - - [20/May/2025 00:35:18] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:35:20,081 [INFO] Sipariþ tamamlandý. Sipariþ No: 16
+2025-05-20 00:35:20,082 [INFO] 127.0.0.1 - - [20/May/2025 00:35:20] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:35:20,085 [INFO] 127.0.0.1 - - [20/May/2025 00:35:20] "GET /tesekkur?siparis_no=16 HTTP/1.1" 200 -
+2025-05-20 00:35:20,393 [INFO] 127.0.0.1 - - [20/May/2025 00:35:20] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:35:35,351 [INFO] 127.0.0.1 - - [20/May/2025 00:35:35] "GET / HTTP/1.1" 200 -
+2025-05-20 00:35:35,659 [INFO] 127.0.0.1 - - [20/May/2025 00:35:35] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 00:35:39,542 [INFO] 127.0.0.1 - - [20/May/2025 00:35:39] "GET / HTTP/1.1" 200 -
+2025-05-20 00:35:39,547 [INFO] 127.0.0.1 - - [20/May/2025 00:35:39] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:35:39,793 [INFO] 127.0.0.1 - - [20/May/2025 00:35:39] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:35:40,103 [INFO] 127.0.0.1 - - [20/May/2025 00:35:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:35:40,408 [INFO] 127.0.0.1 - - [20/May/2025 00:35:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:35:43,511 [INFO] Yeni kullanýcý kaydedildi: testuser1747690541@example.com
+2025-05-20 00:35:43,512 [INFO] 127.0.0.1 - - [20/May/2025 00:35:43] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:35:43,709 [INFO] 127.0.0.1 - - [20/May/2025 00:35:43] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:35:45,183 [INFO] Baþarýlý giriþ: testuser1747690541@example.com
+2025-05-20 00:35:45,183 [INFO] 127.0.0.1 - - [20/May/2025 00:35:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:35:45,186 [INFO] 127.0.0.1 - - [20/May/2025 00:35:45] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:35:49,700 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:35:49,700 [INFO] 127.0.0.1 - - [20/May/2025 00:35:49] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:35:51,406 [INFO] 127.0.0.1 - - [20/May/2025 00:35:51] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:35:52,701 [INFO] Sipariþ tamamlandý. Sipariþ No: 17
+2025-05-20 00:35:52,701 [INFO] 127.0.0.1 - - [20/May/2025 00:35:52] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:35:52,704 [INFO] 127.0.0.1 - - [20/May/2025 00:35:52] "GET /tesekkur?siparis_no=17 HTTP/1.1" 200 -
+2025-05-20 00:35:53,024 [INFO] 127.0.0.1 - - [20/May/2025 00:35:53] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:37:30,252 [INFO] 127.0.0.1 - - [20/May/2025 00:37:30] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:37:33,832 [INFO] 127.0.0.1 - - [20/May/2025 00:37:33] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:37:46,825 [INFO] Yeni kullanýcý kaydedildi: turkantugce1@gmail.com
+2025-05-20 00:37:46,825 [INFO] 127.0.0.1 - - [20/May/2025 00:37:46] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:37:46,827 [INFO] 127.0.0.1 - - [20/May/2025 00:37:46] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:37:54,519 [INFO] Baþarýlý giriþ: turkantugce1@gmail.com
+2025-05-20 00:37:54,519 [INFO] 127.0.0.1 - - [20/May/2025 00:37:54] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:37:54,522 [INFO] 127.0.0.1 - - [20/May/2025 00:37:54] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:37:58,804 [INFO] Sepete ürün eklendi: OLAPLEX. Hair Perfector
+2025-05-20 00:37:58,804 [INFO] 127.0.0.1 - - [20/May/2025 00:37:58] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:38:01,736 [INFO] 127.0.0.1 - - [20/May/2025 00:38:01] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:38:03,634 [INFO] Sipariþ tamamlandý. Sipariþ No: 18
+2025-05-20 00:38:03,634 [INFO] 127.0.0.1 - - [20/May/2025 00:38:03] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:38:03,637 [INFO] 127.0.0.1 - - [20/May/2025 00:38:03] "GET /tesekkur?siparis_no=18 HTTP/1.1" 200 -
+2025-05-20 00:38:03,647 [INFO] 127.0.0.1 - - [20/May/2025 00:38:03] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:38:05,582 [INFO] 127.0.0.1 - - [20/May/2025 00:38:05] "GET / HTTP/1.1" 200 -
+2025-05-20 00:38:05,593 [INFO] 127.0.0.1 - - [20/May/2025 00:38:05] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 00:38:39,572 [INFO] 127.0.0.1 - - [20/May/2025 00:38:39] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:38:42,228 [INFO] Sepete ürün eklendi: The Ordinary Peeling Solution
+2025-05-20 00:38:42,229 [INFO] 127.0.0.1 - - [20/May/2025 00:38:42] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:38:45,054 [INFO] 127.0.0.1 - - [20/May/2025 00:38:45] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:38:47,403 [INFO] Sipariþ tamamlandý. Sipariþ No: 19
+2025-05-20 00:38:47,403 [INFO] 127.0.0.1 - - [20/May/2025 00:38:47] "[32mPOST /checkout HTTP/1.1[0m" 302 -
+2025-05-20 00:38:47,406 [INFO] 127.0.0.1 - - [20/May/2025 00:38:47] "GET /tesekkur?siparis_no=19 HTTP/1.1" 200 -
+2025-05-20 00:38:47,417 [INFO] 127.0.0.1 - - [20/May/2025 00:38:47] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 00:47:26,875 [INFO]  * Detected change in 'C:\\Users\\trknt\\Desktop\\hatayonetimi\\hatayonetimi\\app.py', reloading
+2025-05-20 00:47:26,914 [INFO]  * Restarting with stat
+2025-05-20 00:47:27,827 [WARNING]  * Debugger is active!
+2025-05-20 00:47:27,833 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 00:48:08,220 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-20 00:48:08,221 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-20 00:48:08,221 [INFO]  * Restarting with stat
+2025-05-20 00:48:08,416 [WARNING]  * Debugger is active!
+2025-05-20 00:48:08,420 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 00:48:11,375 [INFO] 127.0.0.1 - - [20/May/2025 00:48:11] "GET / HTTP/1.1" 200 -
+2025-05-20 00:48:11,410 [INFO] 127.0.0.1 - - [20/May/2025 00:48:11] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 00:48:19,312 [INFO] 127.0.0.1 - - [20/May/2025 00:48:19] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:48:23,191 [INFO] Sepete ürün eklendi: CHARONIKA Body Wash
+2025-05-20 00:48:23,192 [INFO] 127.0.0.1 - - [20/May/2025 00:48:23] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:48:26,254 [INFO] 127.0.0.1 - - [20/May/2025 00:48:26] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:48:27,766 [INFO] 127.0.0.1 - - [20/May/2025 00:48:27] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:48:49,338 [INFO] 127.0.0.1 - - [20/May/2025 00:48:49] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 00:48:49,349 [INFO] 127.0.0.1 - - [20/May/2025 00:48:49] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 00:48:54,921 [INFO] 127.0.0.1 - - [20/May/2025 00:48:54] "GET / HTTP/1.1" 200 -
+2025-05-20 00:48:54,932 [INFO] 127.0.0.1 - - [20/May/2025 00:48:54] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 00:49:11,731 [INFO] 127.0.0.1 - - [20/May/2025 00:49:11] "GET / HTTP/1.1" 200 -
+2025-05-20 00:49:11,742 [INFO] 127.0.0.1 - - [20/May/2025 00:49:11] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:49:11,981 [INFO] 127.0.0.1 - - [20/May/2025 00:49:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:49:12,339 [INFO] 127.0.0.1 - - [20/May/2025 00:49:12] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:49:15,630 [INFO] Yeni kullanýcý kaydedildi: testuser1747691353@example.com
+2025-05-20 00:49:15,631 [INFO] 127.0.0.1 - - [20/May/2025 00:49:15] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:49:15,638 [INFO] 127.0.0.1 - - [20/May/2025 00:49:15] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:49:17,401 [INFO] Baþarýlý giriþ: testuser1747691353@example.com
+2025-05-20 00:49:17,403 [INFO] 127.0.0.1 - - [20/May/2025 00:49:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:49:17,407 [INFO] 127.0.0.1 - - [20/May/2025 00:49:17] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:49:20,789 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:49:20,790 [INFO] 127.0.0.1 - - [20/May/2025 00:49:20] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:49:22,847 [INFO] 127.0.0.1 - - [20/May/2025 00:49:22] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:49:24,643 [INFO] 127.0.0.1 - - [20/May/2025 00:49:24] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:49:53,908 [INFO] 127.0.0.1 - - [20/May/2025 00:49:53] "GET / HTTP/1.1" 200 -
+2025-05-20 00:49:53,916 [INFO] 127.0.0.1 - - [20/May/2025 00:49:53] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:49:54,163 [INFO] 127.0.0.1 - - [20/May/2025 00:49:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:49:54,478 [INFO] 127.0.0.1 - - [20/May/2025 00:49:54] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:50:16,344 [INFO] 127.0.0.1 - - [20/May/2025 00:50:16] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:50:20,925 [INFO] Sepete ürün eklendi: OUAI Shampoo
+2025-05-20 00:50:20,926 [INFO] 127.0.0.1 - - [20/May/2025 00:50:20] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:50:23,899 [INFO] 127.0.0.1 - - [20/May/2025 00:50:23] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:50:31,186 [INFO] 127.0.0.1 - - [20/May/2025 00:50:31] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:52:17,666 [INFO] 127.0.0.1 - - [20/May/2025 00:52:17] "GET / HTTP/1.1" 200 -
+2025-05-20 00:52:17,675 [INFO] 127.0.0.1 - - [20/May/2025 00:52:17] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:52:17,941 [INFO] 127.0.0.1 - - [20/May/2025 00:52:17] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:52:18,223 [INFO] 127.0.0.1 - - [20/May/2025 00:52:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:52:18,532 [INFO] 127.0.0.1 - - [20/May/2025 00:52:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:52:21,224 [INFO] Yeni kullanýcý kaydedildi: testuser1747691539@example.com
+2025-05-20 00:52:21,224 [INFO] 127.0.0.1 - - [20/May/2025 00:52:21] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:52:21,394 [INFO] 127.0.0.1 - - [20/May/2025 00:52:21] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:52:23,149 [INFO] Baþarýlý giriþ: testuser1747691539@example.com
+2025-05-20 00:52:23,154 [INFO] 127.0.0.1 - - [20/May/2025 00:52:23] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:52:23,161 [INFO] 127.0.0.1 - - [20/May/2025 00:52:23] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:52:27,056 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:52:27,056 [INFO] 127.0.0.1 - - [20/May/2025 00:52:27] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:52:29,128 [INFO] 127.0.0.1 - - [20/May/2025 00:52:29] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:52:30,412 [INFO] 127.0.0.1 - - [20/May/2025 00:52:30] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:52:39,238 [INFO] 127.0.0.1 - - [20/May/2025 00:52:39] "GET / HTTP/1.1" 200 -
+2025-05-20 00:52:39,244 [INFO] 127.0.0.1 - - [20/May/2025 00:52:39] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:52:39,489 [INFO] 127.0.0.1 - - [20/May/2025 00:52:39] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:52:39,790 [INFO] 127.0.0.1 - - [20/May/2025 00:52:39] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:52:40,108 [INFO] 127.0.0.1 - - [20/May/2025 00:52:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:52:43,026 [INFO] Yeni kullanýcý kaydedildi: testuser1747691561@example.com
+2025-05-20 00:52:43,027 [INFO] 127.0.0.1 - - [20/May/2025 00:52:43] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:52:43,138 [INFO] 127.0.0.1 - - [20/May/2025 00:52:43] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:52:44,655 [INFO] Baþarýlý giriþ: testuser1747691561@example.com
+2025-05-20 00:52:44,658 [INFO] 127.0.0.1 - - [20/May/2025 00:52:44] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:52:44,664 [INFO] 127.0.0.1 - - [20/May/2025 00:52:44] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:52:48,578 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:52:48,578 [INFO] 127.0.0.1 - - [20/May/2025 00:52:48] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:52:50,364 [INFO] 127.0.0.1 - - [20/May/2025 00:52:50] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:52:51,571 [INFO] 127.0.0.1 - - [20/May/2025 00:52:51] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:54:43,464 [INFO] 127.0.0.1 - - [20/May/2025 00:54:43] "GET / HTTP/1.1" 200 -
+2025-05-20 00:54:43,474 [INFO] 127.0.0.1 - - [20/May/2025 00:54:43] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:54:43,713 [INFO] 127.0.0.1 - - [20/May/2025 00:54:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:54:44,027 [INFO] 127.0.0.1 - - [20/May/2025 00:54:44] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:54:48,172 [INFO] Yeni kullanýcý kaydedildi: testuser1747691686@example.com
+2025-05-20 00:54:48,172 [INFO] 127.0.0.1 - - [20/May/2025 00:54:48] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:54:48,175 [INFO] 127.0.0.1 - - [20/May/2025 00:54:48] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:54:49,718 [INFO] Baþarýlý giriþ: testuser1747691686@example.com
+2025-05-20 00:54:49,720 [INFO] 127.0.0.1 - - [20/May/2025 00:54:49] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:54:49,725 [INFO] 127.0.0.1 - - [20/May/2025 00:54:49] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:54:54,559 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:54:54,559 [INFO] 127.0.0.1 - - [20/May/2025 00:54:54] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:54:56,323 [INFO] 127.0.0.1 - - [20/May/2025 00:54:56] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:54:58,114 [INFO] 127.0.0.1 - - [20/May/2025 00:54:58] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:55:06,813 [INFO] 127.0.0.1 - - [20/May/2025 00:55:06] "GET / HTTP/1.1" 200 -
+2025-05-20 00:55:06,822 [INFO] 127.0.0.1 - - [20/May/2025 00:55:06] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:55:07,078 [INFO] 127.0.0.1 - - [20/May/2025 00:55:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:55:07,385 [INFO] 127.0.0.1 - - [20/May/2025 00:55:07] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:55:10,338 [INFO] Yeni kullanýcý kaydedildi: testuser1747691708@example.com
+2025-05-20 00:55:10,339 [INFO] 127.0.0.1 - - [20/May/2025 00:55:10] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:55:10,345 [INFO] 127.0.0.1 - - [20/May/2025 00:55:10] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:55:11,693 [INFO] Baþarýlý giriþ: testuser1747691708@example.com
+2025-05-20 00:55:11,694 [INFO] 127.0.0.1 - - [20/May/2025 00:55:11] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:55:11,701 [INFO] 127.0.0.1 - - [20/May/2025 00:55:11] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:55:15,434 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:55:15,434 [INFO] 127.0.0.1 - - [20/May/2025 00:55:15] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:55:17,468 [INFO] 127.0.0.1 - - [20/May/2025 00:55:17] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:55:19,386 [INFO] 127.0.0.1 - - [20/May/2025 00:55:19] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:56:42,907 [INFO] 127.0.0.1 - - [20/May/2025 00:56:42] "GET / HTTP/1.1" 200 -
+2025-05-20 00:56:42,917 [INFO] 127.0.0.1 - - [20/May/2025 00:56:42] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:56:43,182 [INFO] 127.0.0.1 - - [20/May/2025 00:56:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:56:43,513 [INFO] 127.0.0.1 - - [20/May/2025 00:56:43] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:56:46,896 [INFO] Yeni kullanýcý kaydedildi: testuser1747691805@example.com
+2025-05-20 00:56:46,897 [INFO] 127.0.0.1 - - [20/May/2025 00:56:46] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:56:46,900 [INFO] 127.0.0.1 - - [20/May/2025 00:56:46] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:56:48,410 [INFO] Baþarýlý giriþ: testuser1747691805@example.com
+2025-05-20 00:56:48,412 [INFO] 127.0.0.1 - - [20/May/2025 00:56:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:56:48,416 [INFO] 127.0.0.1 - - [20/May/2025 00:56:48] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:56:52,797 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:56:52,797 [INFO] 127.0.0.1 - - [20/May/2025 00:56:52] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:56:54,405 [INFO] 127.0.0.1 - - [20/May/2025 00:56:54] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:56:56,001 [INFO] 127.0.0.1 - - [20/May/2025 00:56:56] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:57:00,784 [INFO] 127.0.0.1 - - [20/May/2025 00:57:00] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 00:57:01,102 [INFO] 127.0.0.1 - - [20/May/2025 00:57:01] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 00:57:25,263 [INFO] 127.0.0.1 - - [20/May/2025 00:57:25] "GET / HTTP/1.1" 200 -
+2025-05-20 00:57:25,269 [INFO] 127.0.0.1 - - [20/May/2025 00:57:25] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 00:57:25,525 [INFO] 127.0.0.1 - - [20/May/2025 00:57:25] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 00:57:25,830 [INFO] 127.0.0.1 - - [20/May/2025 00:57:25] "GET /personal HTTP/1.1" 200 -
+2025-05-20 00:57:30,362 [INFO] Yeni kullanýcý kaydedildi: testuser1747691848@example.com
+2025-05-20 00:57:30,363 [INFO] 127.0.0.1 - - [20/May/2025 00:57:30] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 00:57:30,366 [INFO] 127.0.0.1 - - [20/May/2025 00:57:30] "GET /login HTTP/1.1" 200 -
+2025-05-20 00:57:31,828 [INFO] Baþarýlý giriþ: testuser1747691848@example.com
+2025-05-20 00:57:31,830 [INFO] 127.0.0.1 - - [20/May/2025 00:57:31] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 00:57:31,967 [INFO] 127.0.0.1 - - [20/May/2025 00:57:31] "GET /products HTTP/1.1" 200 -
+2025-05-20 00:57:36,287 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 00:57:36,289 [INFO] 127.0.0.1 - - [20/May/2025 00:57:36] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 00:57:37,690 [INFO] 127.0.0.1 - - [20/May/2025 00:57:37] "GET /cart HTTP/1.1" 200 -
+2025-05-20 00:57:38,883 [INFO] 127.0.0.1 - - [20/May/2025 00:57:38] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 00:57:56,406 [INFO] 127.0.0.1 - - [20/May/2025 00:57:56] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 00:57:56,716 [INFO] 127.0.0.1 - - [20/May/2025 00:57:56] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:00:14,637 [INFO] 127.0.0.1 - - [20/May/2025 01:00:14] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:00:14,649 [INFO] 127.0.0.1 - - [20/May/2025 01:00:14] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 01:03:24,172 [INFO] 127.0.0.1 - - [20/May/2025 01:03:24] "GET / HTTP/1.1" 200 -
+2025-05-20 01:03:24,183 [INFO] 127.0.0.1 - - [20/May/2025 01:03:24] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:03:24,410 [INFO] 127.0.0.1 - - [20/May/2025 01:03:24] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:03:24,742 [INFO] 127.0.0.1 - - [20/May/2025 01:03:24] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:03:28,086 [INFO] Yeni kullanýcý kaydedildi: testuser1747692206@example.com
+2025-05-20 01:03:28,088 [INFO] 127.0.0.1 - - [20/May/2025 01:03:28] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:03:28,092 [INFO] 127.0.0.1 - - [20/May/2025 01:03:28] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:03:29,500 [INFO] Baþarýlý giriþ: testuser1747692206@example.com
+2025-05-20 01:03:29,502 [INFO] 127.0.0.1 - - [20/May/2025 01:03:29] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:03:29,507 [INFO] 127.0.0.1 - - [20/May/2025 01:03:29] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:03:32,650 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:03:32,650 [INFO] 127.0.0.1 - - [20/May/2025 01:03:32] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:03:34,280 [INFO] 127.0.0.1 - - [20/May/2025 01:03:34] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:03:35,376 [INFO] 127.0.0.1 - - [20/May/2025 01:03:35] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:03:40,259 [INFO] 127.0.0.1 - - [20/May/2025 01:03:40] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:03:40,571 [INFO] 127.0.0.1 - - [20/May/2025 01:03:40] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:03:49,310 [INFO] 127.0.0.1 - - [20/May/2025 01:03:49] "GET / HTTP/1.1" 200 -
+2025-05-20 01:03:49,318 [INFO] 127.0.0.1 - - [20/May/2025 01:03:49] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:03:49,567 [INFO] 127.0.0.1 - - [20/May/2025 01:03:49] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:03:49,862 [INFO] 127.0.0.1 - - [20/May/2025 01:03:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:03:50,169 [INFO] 127.0.0.1 - - [20/May/2025 01:03:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:03:52,377 [INFO] Yeni kullanýcý kaydedildi: testuser1747692231@example.com
+2025-05-20 01:03:52,378 [INFO] 127.0.0.1 - - [20/May/2025 01:03:52] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:03:52,514 [INFO] 127.0.0.1 - - [20/May/2025 01:03:52] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:03:54,024 [INFO] Baþarýlý giriþ: testuser1747692231@example.com
+2025-05-20 01:03:54,026 [INFO] 127.0.0.1 - - [20/May/2025 01:03:54] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:03:54,030 [INFO] 127.0.0.1 - - [20/May/2025 01:03:54] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:03:57,825 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:03:57,826 [INFO] 127.0.0.1 - - [20/May/2025 01:03:57] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:03:59,752 [INFO] 127.0.0.1 - - [20/May/2025 01:03:59] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:04:01,226 [INFO] 127.0.0.1 - - [20/May/2025 01:04:01] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:04:06,288 [INFO] 127.0.0.1 - - [20/May/2025 01:04:06] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:04:06,592 [INFO] 127.0.0.1 - - [20/May/2025 01:04:06] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:05:13,230 [INFO] 127.0.0.1 - - [20/May/2025 01:05:13] "GET / HTTP/1.1" 200 -
+2025-05-20 01:05:13,238 [INFO] 127.0.0.1 - - [20/May/2025 01:05:13] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:05:13,480 [INFO] 127.0.0.1 - - [20/May/2025 01:05:13] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:05:13,801 [INFO] 127.0.0.1 - - [20/May/2025 01:05:13] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:05:17,269 [INFO] Yeni kullanýcý kaydedildi: testuser1747692315@example.com
+2025-05-20 01:05:17,270 [INFO] 127.0.0.1 - - [20/May/2025 01:05:17] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:05:17,271 [INFO] 127.0.0.1 - - [20/May/2025 01:05:17] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:05:18,786 [INFO] Baþarýlý giriþ: testuser1747692315@example.com
+2025-05-20 01:05:18,788 [INFO] 127.0.0.1 - - [20/May/2025 01:05:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:05:18,793 [INFO] 127.0.0.1 - - [20/May/2025 01:05:18] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:05:23,468 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:05:23,468 [INFO] 127.0.0.1 - - [20/May/2025 01:05:23] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:05:25,148 [INFO] 127.0.0.1 - - [20/May/2025 01:05:25] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:05:26,918 [INFO] 127.0.0.1 - - [20/May/2025 01:05:26] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:05:32,565 [INFO] 127.0.0.1 - - [20/May/2025 01:05:32] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:05:32,883 [INFO] 127.0.0.1 - - [20/May/2025 01:05:32] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:05:37,607 [INFO] 127.0.0.1 - - [20/May/2025 01:05:37] "GET / HTTP/1.1" 200 -
+2025-05-20 01:05:37,612 [INFO] 127.0.0.1 - - [20/May/2025 01:05:37] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:05:42,829 [INFO] 127.0.0.1 - - [20/May/2025 01:05:42] "GET / HTTP/1.1" 200 -
+2025-05-20 01:05:42,834 [INFO] 127.0.0.1 - - [20/May/2025 01:05:42] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:05:43,080 [INFO] 127.0.0.1 - - [20/May/2025 01:05:43] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:05:43,393 [INFO] 127.0.0.1 - - [20/May/2025 01:05:43] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:05:47,518 [INFO] Yeni kullanýcý kaydedildi: testuser1747692345@example.com
+2025-05-20 01:05:47,520 [INFO] 127.0.0.1 - - [20/May/2025 01:05:47] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:05:47,524 [INFO] 127.0.0.1 - - [20/May/2025 01:05:47] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:05:48,939 [INFO] Baþarýlý giriþ: testuser1747692345@example.com
+2025-05-20 01:05:48,941 [INFO] 127.0.0.1 - - [20/May/2025 01:05:48] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:05:49,079 [INFO] 127.0.0.1 - - [20/May/2025 01:05:49] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:05:53,758 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:05:53,759 [INFO] 127.0.0.1 - - [20/May/2025 01:05:53] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:05:54,807 [INFO] 127.0.0.1 - - [20/May/2025 01:05:54] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:05:56,099 [INFO] 127.0.0.1 - - [20/May/2025 01:05:56] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:06:00,895 [INFO] 127.0.0.1 - - [20/May/2025 01:06:00] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:06:01,207 [INFO] 127.0.0.1 - - [20/May/2025 01:06:01] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:06:06,139 [INFO] 127.0.0.1 - - [20/May/2025 01:06:06] "GET / HTTP/1.1" 200 -
+2025-05-20 01:06:06,146 [INFO] 127.0.0.1 - - [20/May/2025 01:06:06] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:11:36,050 [INFO] 127.0.0.1 - - [20/May/2025 01:11:36] "GET / HTTP/1.1" 200 -
+2025-05-20 01:11:36,059 [INFO] 127.0.0.1 - - [20/May/2025 01:11:36] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:12:21,771 [INFO] 127.0.0.1 - - [20/May/2025 01:12:21] "GET / HTTP/1.1" 200 -
+2025-05-20 01:12:21,777 [INFO] 127.0.0.1 - - [20/May/2025 01:12:21] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:12:22,034 [INFO] 127.0.0.1 - - [20/May/2025 01:12:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:12:22,349 [INFO] 127.0.0.1 - - [20/May/2025 01:12:22] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:12:26,042 [INFO] Yeni kullanýcý kaydedildi: testuser1747692744@example.com
+2025-05-20 01:12:26,043 [INFO] 127.0.0.1 - - [20/May/2025 01:12:26] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:12:26,183 [INFO] 127.0.0.1 - - [20/May/2025 01:12:26] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:12:27,668 [INFO] Baþarýlý giriþ: testuser1747692744@example.com
+2025-05-20 01:12:27,670 [INFO] 127.0.0.1 - - [20/May/2025 01:12:27] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:12:27,675 [INFO] 127.0.0.1 - - [20/May/2025 01:12:27] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:12:32,078 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:12:32,079 [INFO] 127.0.0.1 - - [20/May/2025 01:12:32] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:12:33,699 [INFO] 127.0.0.1 - - [20/May/2025 01:12:33] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:12:35,520 [INFO] 127.0.0.1 - - [20/May/2025 01:12:35] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:12:41,021 [INFO] 127.0.0.1 - - [20/May/2025 01:12:41] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:12:41,333 [INFO] 127.0.0.1 - - [20/May/2025 01:12:41] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:12:45,981 [INFO] 127.0.0.1 - - [20/May/2025 01:12:45] "GET / HTTP/1.1" 200 -
+2025-05-20 01:12:45,989 [INFO] 127.0.0.1 - - [20/May/2025 01:12:45] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:12:52,612 [INFO] 127.0.0.1 - - [20/May/2025 01:12:52] "GET / HTTP/1.1" 200 -
+2025-05-20 01:12:52,618 [INFO] 127.0.0.1 - - [20/May/2025 01:12:52] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:12:52,863 [INFO] 127.0.0.1 - - [20/May/2025 01:12:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:12:53,180 [INFO] 127.0.0.1 - - [20/May/2025 01:12:53] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:12:56,694 [INFO] Yeni kullanýcý kaydedildi: testuser1747692774@example.com
+2025-05-20 01:12:56,696 [INFO] 127.0.0.1 - - [20/May/2025 01:12:56] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:12:56,699 [INFO] 127.0.0.1 - - [20/May/2025 01:12:56] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:12:58,079 [INFO] Baþarýlý giriþ: testuser1747692774@example.com
+2025-05-20 01:12:58,081 [INFO] 127.0.0.1 - - [20/May/2025 01:12:58] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:12:58,090 [INFO] 127.0.0.1 - - [20/May/2025 01:12:58] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:13:03,608 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:13:03,609 [INFO] 127.0.0.1 - - [20/May/2025 01:13:03] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:13:05,265 [INFO] 127.0.0.1 - - [20/May/2025 01:13:05] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:13:06,417 [INFO] 127.0.0.1 - - [20/May/2025 01:13:06] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:13:11,651 [INFO] 127.0.0.1 - - [20/May/2025 01:13:11] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:13:11,963 [INFO] 127.0.0.1 - - [20/May/2025 01:13:11] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:13:16,664 [INFO] 127.0.0.1 - - [20/May/2025 01:13:16] "GET / HTTP/1.1" 200 -
+2025-05-20 01:13:16,680 [INFO] 127.0.0.1 - - [20/May/2025 01:13:16] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:14:56,959 [INFO] 127.0.0.1 - - [20/May/2025 01:14:56] "GET / HTTP/1.1" 200 -
+2025-05-20 01:14:56,968 [INFO] 127.0.0.1 - - [20/May/2025 01:14:56] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:14:57,211 [INFO] 127.0.0.1 - - [20/May/2025 01:14:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:14:57,525 [INFO] 127.0.0.1 - - [20/May/2025 01:14:57] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:15:01,631 [INFO] Yeni kullanýcý kaydedildi: testuser1747692899@example.com
+2025-05-20 01:15:01,633 [INFO] 127.0.0.1 - - [20/May/2025 01:15:01] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:15:01,637 [INFO] 127.0.0.1 - - [20/May/2025 01:15:01] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:15:03,089 [INFO] Baþarýlý giriþ: testuser1747692899@example.com
+2025-05-20 01:15:03,091 [INFO] 127.0.0.1 - - [20/May/2025 01:15:03] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:15:03,094 [INFO] 127.0.0.1 - - [20/May/2025 01:15:03] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:15:07,203 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:15:07,204 [INFO] 127.0.0.1 - - [20/May/2025 01:15:07] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:15:08,983 [INFO] 127.0.0.1 - - [20/May/2025 01:15:08] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:15:10,765 [INFO] 127.0.0.1 - - [20/May/2025 01:15:10] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:15:15,631 [INFO] 127.0.0.1 - - [20/May/2025 01:15:15] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:15:15,948 [INFO] 127.0.0.1 - - [20/May/2025 01:15:15] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:15:20,768 [INFO] 127.0.0.1 - - [20/May/2025 01:15:20] "GET / HTTP/1.1" 200 -
+2025-05-20 01:15:20,774 [INFO] 127.0.0.1 - - [20/May/2025 01:15:20] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:15:26,474 [INFO] 127.0.0.1 - - [20/May/2025 01:15:26] "GET / HTTP/1.1" 200 -
+2025-05-20 01:15:26,480 [INFO] 127.0.0.1 - - [20/May/2025 01:15:26] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:15:26,723 [INFO] 127.0.0.1 - - [20/May/2025 01:15:26] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:15:27,021 [INFO] 127.0.0.1 - - [20/May/2025 01:15:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:15:27,340 [INFO] 127.0.0.1 - - [20/May/2025 01:15:27] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:15:30,547 [INFO] Yeni kullanýcý kaydedildi: testuser1747692928@example.com
+2025-05-20 01:15:30,547 [INFO] 127.0.0.1 - - [20/May/2025 01:15:30] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:15:30,658 [INFO] 127.0.0.1 - - [20/May/2025 01:15:30] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:15:32,260 [INFO] Baþarýlý giriþ: testuser1747692928@example.com
+2025-05-20 01:15:32,261 [INFO] 127.0.0.1 - - [20/May/2025 01:15:32] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:15:32,265 [INFO] 127.0.0.1 - - [20/May/2025 01:15:32] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:15:36,474 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:15:36,475 [INFO] 127.0.0.1 - - [20/May/2025 01:15:36] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:15:38,331 [INFO] 127.0.0.1 - - [20/May/2025 01:15:38] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:15:39,534 [INFO] 127.0.0.1 - - [20/May/2025 01:15:39] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:15:44,471 [INFO] 127.0.0.1 - - [20/May/2025 01:15:44] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:15:44,780 [INFO] 127.0.0.1 - - [20/May/2025 01:15:44] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:15:49,678 [INFO] 127.0.0.1 - - [20/May/2025 01:15:49] "GET / HTTP/1.1" 200 -
+2025-05-20 01:15:49,694 [INFO] 127.0.0.1 - - [20/May/2025 01:15:49] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:16:10,857 [INFO] 127.0.0.1 - - [20/May/2025 01:16:10] "GET / HTTP/1.1" 200 -
+2025-05-20 01:16:10,868 [INFO] 127.0.0.1 - - [20/May/2025 01:16:10] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:16:11,110 [INFO] 127.0.0.1 - - [20/May/2025 01:16:11] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:16:11,425 [INFO] 127.0.0.1 - - [20/May/2025 01:16:11] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:16:15,324 [INFO] Yeni kullanýcý kaydedildi: testuser1747692973@example.com
+2025-05-20 01:16:15,324 [INFO] 127.0.0.1 - - [20/May/2025 01:16:15] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:16:15,326 [INFO] 127.0.0.1 - - [20/May/2025 01:16:15] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:16:16,887 [INFO] Baþarýlý giriþ: testuser1747692973@example.com
+2025-05-20 01:16:16,889 [INFO] 127.0.0.1 - - [20/May/2025 01:16:16] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:16:16,892 [INFO] 127.0.0.1 - - [20/May/2025 01:16:16] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:16:20,943 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:16:20,943 [INFO] 127.0.0.1 - - [20/May/2025 01:16:20] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:16:22,624 [INFO] 127.0.0.1 - - [20/May/2025 01:16:22] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:16:24,158 [INFO] 127.0.0.1 - - [20/May/2025 01:16:24] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:16:29,341 [INFO] 127.0.0.1 - - [20/May/2025 01:16:29] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:16:29,658 [INFO] 127.0.0.1 - - [20/May/2025 01:16:29] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:16:34,361 [INFO] 127.0.0.1 - - [20/May/2025 01:16:34] "GET / HTTP/1.1" 200 -
+2025-05-20 01:16:34,372 [INFO] 127.0.0.1 - - [20/May/2025 01:16:34] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:16:46,298 [INFO] 127.0.0.1 - - [20/May/2025 01:16:46] "GET / HTTP/1.1" 200 -
+2025-05-20 01:16:46,604 [INFO] 127.0.0.1 - - [20/May/2025 01:16:46] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:16:50,588 [INFO] 127.0.0.1 - - [20/May/2025 01:16:50] "GET / HTTP/1.1" 200 -
+2025-05-20 01:16:50,594 [INFO] 127.0.0.1 - - [20/May/2025 01:16:50] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 01:16:50,841 [INFO] 127.0.0.1 - - [20/May/2025 01:16:50] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 01:16:51,157 [INFO] 127.0.0.1 - - [20/May/2025 01:16:51] "GET /personal HTTP/1.1" 200 -
+2025-05-20 01:16:54,955 [INFO] Yeni kullanýcý kaydedildi: testuser1747693013@example.com
+2025-05-20 01:16:54,956 [INFO] 127.0.0.1 - - [20/May/2025 01:16:54] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 01:16:54,959 [INFO] 127.0.0.1 - - [20/May/2025 01:16:54] "GET /login HTTP/1.1" 200 -
+2025-05-20 01:16:56,361 [INFO] Baþarýlý giriþ: testuser1747693013@example.com
+2025-05-20 01:16:56,362 [INFO] 127.0.0.1 - - [20/May/2025 01:16:56] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 01:16:56,366 [INFO] 127.0.0.1 - - [20/May/2025 01:16:56] "GET /products HTTP/1.1" 200 -
+2025-05-20 01:17:00,457 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 01:17:00,458 [INFO] 127.0.0.1 - - [20/May/2025 01:17:00] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 01:17:02,324 [INFO] 127.0.0.1 - - [20/May/2025 01:17:02] "GET /cart HTTP/1.1" 200 -
+2025-05-20 01:17:03,514 [INFO] 127.0.0.1 - - [20/May/2025 01:17:03] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 01:17:09,028 [INFO] 127.0.0.1 - - [20/May/2025 01:17:09] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 01:17:09,340 [INFO] 127.0.0.1 - - [20/May/2025 01:17:09] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 01:17:13,587 [INFO] 127.0.0.1 - - [20/May/2025 01:17:13] "GET / HTTP/1.1" 200 -
+2025-05-20 01:17:13,593 [INFO] 127.0.0.1 - - [20/May/2025 01:17:13] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 01:17:25,122 [INFO] 127.0.0.1 - - [20/May/2025 01:17:25] "GET / HTTP/1.1" 200 -
+2025-05-20 01:17:25,425 [INFO] 127.0.0.1 - - [20/May/2025 01:17:25] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:42:06,914 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-20 09:42:06,915 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-20 09:42:06,916 [INFO]  * Restarting with stat
+2025-05-20 09:42:07,231 [WARNING]  * Debugger is active!
+2025-05-20 09:42:07,235 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 09:42:11,700 [INFO] 127.0.0.1 - - [20/May/2025 09:42:11] "GET / HTTP/1.1" 200 -
+2025-05-20 09:42:11,817 [INFO] 127.0.0.1 - - [20/May/2025 09:42:11] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:42:12,151 [INFO] 127.0.0.1 - - [20/May/2025 09:42:12] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:42:46,953 [INFO] 127.0.0.1 - - [20/May/2025 09:42:46] "GET / HTTP/1.1" 200 -
+2025-05-20 09:42:46,975 [INFO] 127.0.0.1 - - [20/May/2025 09:42:46] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:42:47,238 [INFO] 127.0.0.1 - - [20/May/2025 09:42:47] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:42:47,686 [INFO] 127.0.0.1 - - [20/May/2025 09:42:47] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:42:51,490 [INFO] Yeni kullanýcý kaydedildi: testuser1747723369@example.com
+2025-05-20 09:42:51,491 [INFO] 127.0.0.1 - - [20/May/2025 09:42:51] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:42:51,497 [INFO] 127.0.0.1 - - [20/May/2025 09:42:51] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:42:53,077 [INFO] Baþarýlý giriþ: testuser1747723369@example.com
+2025-05-20 09:42:53,080 [INFO] 127.0.0.1 - - [20/May/2025 09:42:53] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:42:53,090 [INFO] 127.0.0.1 - - [20/May/2025 09:42:53] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:42:57,396 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:42:57,397 [INFO] 127.0.0.1 - - [20/May/2025 09:42:57] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:42:59,440 [INFO] 127.0.0.1 - - [20/May/2025 09:42:59] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:43:01,681 [INFO] 127.0.0.1 - - [20/May/2025 09:43:01] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:43:07,285 [INFO] 127.0.0.1 - - [20/May/2025 09:43:07] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:43:07,591 [INFO] 127.0.0.1 - - [20/May/2025 09:43:07] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:43:12,812 [INFO] 127.0.0.1 - - [20/May/2025 09:43:12] "GET / HTTP/1.1" 200 -
+2025-05-20 09:43:12,821 [INFO] 127.0.0.1 - - [20/May/2025 09:43:12] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:43:24,134 [INFO] 127.0.0.1 - - [20/May/2025 09:43:24] "GET / HTTP/1.1" 200 -
+2025-05-20 09:43:24,448 [INFO] 127.0.0.1 - - [20/May/2025 09:43:24] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:43:29,133 [INFO] 127.0.0.1 - - [20/May/2025 09:43:29] "GET / HTTP/1.1" 200 -
+2025-05-20 09:43:29,158 [INFO] 127.0.0.1 - - [20/May/2025 09:43:29] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:43:29,426 [INFO] 127.0.0.1 - - [20/May/2025 09:43:29] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:43:29,867 [INFO] 127.0.0.1 - - [20/May/2025 09:43:29] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:43:34,288 [INFO] Yeni kullanýcý kaydedildi: testuser1747723412@example.com
+2025-05-20 09:43:34,289 [INFO] 127.0.0.1 - - [20/May/2025 09:43:34] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:43:34,294 [INFO] 127.0.0.1 - - [20/May/2025 09:43:34] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:43:35,945 [INFO] Baþarýlý giriþ: testuser1747723412@example.com
+2025-05-20 09:43:35,946 [INFO] 127.0.0.1 - - [20/May/2025 09:43:35] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:43:35,952 [INFO] 127.0.0.1 - - [20/May/2025 09:43:35] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:43:40,568 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:43:40,573 [INFO] 127.0.0.1 - - [20/May/2025 09:43:40] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:43:42,487 [INFO] 127.0.0.1 - - [20/May/2025 09:43:42] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:43:44,440 [INFO] 127.0.0.1 - - [20/May/2025 09:43:44] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:43:51,141 [INFO] 127.0.0.1 - - [20/May/2025 09:43:51] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:43:51,454 [INFO] 127.0.0.1 - - [20/May/2025 09:43:51] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:43:56,219 [INFO] 127.0.0.1 - - [20/May/2025 09:43:56] "GET / HTTP/1.1" 200 -
+2025-05-20 09:43:56,260 [INFO] 127.0.0.1 - - [20/May/2025 09:43:56] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:44:08,136 [INFO] 127.0.0.1 - - [20/May/2025 09:44:08] "GET / HTTP/1.1" 200 -
+2025-05-20 09:44:08,446 [INFO] 127.0.0.1 - - [20/May/2025 09:44:08] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:48:14,151 [INFO] 127.0.0.1 - - [20/May/2025 09:48:14] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:48:15,736 [INFO] 127.0.0.1 - - [20/May/2025 09:48:15] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:48:17,641 [INFO] Baþarýlý giriþ: turkantugce1@gmail.com
+2025-05-20 09:48:17,643 [INFO] 127.0.0.1 - - [20/May/2025 09:48:17] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:48:17,648 [INFO] 127.0.0.1 - - [20/May/2025 09:48:17] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:48:21,159 [INFO] 127.0.0.1 - - [20/May/2025 09:48:21] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:48:22,681 [INFO] 127.0.0.1 - - [20/May/2025 09:48:22] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:48:37,613 [INFO] 127.0.0.1 - - [20/May/2025 09:48:37] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:48:37,634 [INFO] 127.0.0.1 - - [20/May/2025 09:48:37] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 09:50:38,114 [INFO] 127.0.0.1 - - [20/May/2025 09:50:38] "GET / HTTP/1.1" 200 -
+2025-05-20 09:50:38,127 [INFO] 127.0.0.1 - - [20/May/2025 09:50:38] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:50:38,405 [INFO] 127.0.0.1 - - [20/May/2025 09:50:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:50:38,849 [INFO] 127.0.0.1 - - [20/May/2025 09:50:38] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:50:43,421 [INFO] Yeni kullanýcý kaydedildi: testuser1747723841@example.com
+2025-05-20 09:50:43,422 [INFO] 127.0.0.1 - - [20/May/2025 09:50:43] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:50:43,427 [INFO] 127.0.0.1 - - [20/May/2025 09:50:43] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:50:45,319 [INFO] Baþarýlý giriþ: testuser1747723841@example.com
+2025-05-20 09:50:45,321 [INFO] 127.0.0.1 - - [20/May/2025 09:50:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:50:45,327 [INFO] 127.0.0.1 - - [20/May/2025 09:50:45] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:50:50,478 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:50:50,479 [INFO] 127.0.0.1 - - [20/May/2025 09:50:50] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:50:52,587 [INFO] 127.0.0.1 - - [20/May/2025 09:50:52] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:50:54,431 [INFO] 127.0.0.1 - - [20/May/2025 09:50:54] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:51:00,315 [INFO] 127.0.0.1 - - [20/May/2025 09:51:00] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:51:00,621 [INFO] 127.0.0.1 - - [20/May/2025 09:51:00] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:51:05,540 [INFO] 127.0.0.1 - - [20/May/2025 09:51:05] "GET / HTTP/1.1" 200 -
+2025-05-20 09:51:05,564 [INFO] 127.0.0.1 - - [20/May/2025 09:51:05] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:51:17,676 [INFO] 127.0.0.1 - - [20/May/2025 09:51:17] "GET / HTTP/1.1" 200 -
+2025-05-20 09:51:17,969 [INFO] 127.0.0.1 - - [20/May/2025 09:51:17] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:51:23,117 [INFO] 127.0.0.1 - - [20/May/2025 09:51:23] "GET / HTTP/1.1" 200 -
+2025-05-20 09:51:23,126 [INFO] 127.0.0.1 - - [20/May/2025 09:51:23] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:51:23,430 [INFO] 127.0.0.1 - - [20/May/2025 09:51:23] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:51:23,839 [INFO] 127.0.0.1 - - [20/May/2025 09:51:23] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:51:28,231 [INFO] Yeni kullanýcý kaydedildi: testuser1747723886@example.com
+2025-05-20 09:51:28,232 [INFO] 127.0.0.1 - - [20/May/2025 09:51:28] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:51:28,239 [INFO] 127.0.0.1 - - [20/May/2025 09:51:28] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:51:30,214 [INFO] Baþarýlý giriþ: testuser1747723886@example.com
+2025-05-20 09:51:30,217 [INFO] 127.0.0.1 - - [20/May/2025 09:51:30] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:51:30,223 [INFO] 127.0.0.1 - - [20/May/2025 09:51:30] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:51:34,928 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:51:34,929 [INFO] 127.0.0.1 - - [20/May/2025 09:51:34] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:51:37,308 [INFO] 127.0.0.1 - - [20/May/2025 09:51:37] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:51:38,496 [INFO] 127.0.0.1 - - [20/May/2025 09:51:38] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:51:43,781 [INFO] 127.0.0.1 - - [20/May/2025 09:51:43] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:51:44,098 [INFO] 127.0.0.1 - - [20/May/2025 09:51:44] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:51:48,591 [INFO] 127.0.0.1 - - [20/May/2025 09:51:48] "GET / HTTP/1.1" 200 -
+2025-05-20 09:51:48,607 [INFO] 127.0.0.1 - - [20/May/2025 09:51:48] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:51:59,626 [INFO] 127.0.0.1 - - [20/May/2025 09:51:59] "GET / HTTP/1.1" 200 -
+2025-05-20 09:51:59,934 [INFO] 127.0.0.1 - - [20/May/2025 09:51:59] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:57:35,705 [INFO] 127.0.0.1 - - [20/May/2025 09:57:35] "GET / HTTP/1.1" 200 -
+2025-05-20 09:57:35,723 [INFO] 127.0.0.1 - - [20/May/2025 09:57:35] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:57:35,988 [INFO] 127.0.0.1 - - [20/May/2025 09:57:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:57:36,434 [INFO] 127.0.0.1 - - [20/May/2025 09:57:36] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:57:40,211 [INFO] Yeni kullanýcý kaydedildi: testuser1747724258@example.com
+2025-05-20 09:57:40,212 [INFO] 127.0.0.1 - - [20/May/2025 09:57:40] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:57:40,218 [INFO] 127.0.0.1 - - [20/May/2025 09:57:40] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:57:42,224 [INFO] Baþarýlý giriþ: testuser1747724258@example.com
+2025-05-20 09:57:42,225 [INFO] 127.0.0.1 - - [20/May/2025 09:57:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:57:42,231 [INFO] 127.0.0.1 - - [20/May/2025 09:57:42] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:57:46,882 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:57:46,882 [INFO] 127.0.0.1 - - [20/May/2025 09:57:46] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:57:49,023 [INFO] 127.0.0.1 - - [20/May/2025 09:57:49] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:57:51,064 [INFO] 127.0.0.1 - - [20/May/2025 09:57:51] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:57:57,203 [INFO] 127.0.0.1 - - [20/May/2025 09:57:57] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:57:57,491 [INFO] 127.0.0.1 - - [20/May/2025 09:57:57] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:58:02,820 [INFO] 127.0.0.1 - - [20/May/2025 09:58:02] "GET / HTTP/1.1" 200 -
+2025-05-20 09:58:02,854 [INFO] 127.0.0.1 - - [20/May/2025 09:58:02] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:58:14,854 [INFO] 127.0.0.1 - - [20/May/2025 09:58:14] "GET / HTTP/1.1" 200 -
+2025-05-20 09:58:15,171 [INFO] 127.0.0.1 - - [20/May/2025 09:58:15] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:58:19,808 [INFO] 127.0.0.1 - - [20/May/2025 09:58:19] "GET / HTTP/1.1" 200 -
+2025-05-20 09:58:19,825 [INFO] 127.0.0.1 - - [20/May/2025 09:58:19] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 09:58:20,107 [INFO] 127.0.0.1 - - [20/May/2025 09:58:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 09:58:20,524 [INFO] 127.0.0.1 - - [20/May/2025 09:58:20] "GET /personal HTTP/1.1" 200 -
+2025-05-20 09:58:24,766 [INFO] Yeni kullanýcý kaydedildi: testuser1747724302@example.com
+2025-05-20 09:58:24,767 [INFO] 127.0.0.1 - - [20/May/2025 09:58:24] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 09:58:24,775 [INFO] 127.0.0.1 - - [20/May/2025 09:58:24] "GET /login HTTP/1.1" 200 -
+2025-05-20 09:58:26,680 [INFO] Baþarýlý giriþ: testuser1747724302@example.com
+2025-05-20 09:58:26,681 [INFO] 127.0.0.1 - - [20/May/2025 09:58:26] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 09:58:26,687 [INFO] 127.0.0.1 - - [20/May/2025 09:58:26] "GET /products HTTP/1.1" 200 -
+2025-05-20 09:58:30,806 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 09:58:30,806 [INFO] 127.0.0.1 - - [20/May/2025 09:58:30] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 09:58:32,559 [INFO] 127.0.0.1 - - [20/May/2025 09:58:32] "GET /cart HTTP/1.1" 200 -
+2025-05-20 09:58:34,461 [INFO] 127.0.0.1 - - [20/May/2025 09:58:34] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 09:58:40,492 [INFO] 127.0.0.1 - - [20/May/2025 09:58:40] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 09:58:40,517 [INFO] 127.0.0.1 - - [20/May/2025 09:58:40] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 09:58:45,598 [INFO] 127.0.0.1 - - [20/May/2025 09:58:45] "GET / HTTP/1.1" 200 -
+2025-05-20 09:58:45,622 [INFO] 127.0.0.1 - - [20/May/2025 09:58:45] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 09:58:57,365 [INFO] 127.0.0.1 - - [20/May/2025 09:58:57] "GET / HTTP/1.1" 200 -
+2025-05-20 09:58:57,672 [INFO] 127.0.0.1 - - [20/May/2025 09:58:57] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:01:54,576 [INFO] 127.0.0.1 - - [20/May/2025 10:01:54] "GET / HTTP/1.1" 200 -
+2025-05-20 10:01:54,594 [INFO] 127.0.0.1 - - [20/May/2025 10:01:54] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 10:01:54,877 [INFO] 127.0.0.1 - - [20/May/2025 10:01:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 10:01:55,370 [INFO] 127.0.0.1 - - [20/May/2025 10:01:55] "GET /personal HTTP/1.1" 200 -
+2025-05-20 10:02:00,105 [INFO] Yeni kullanýcý kaydedildi: testuser1747724517@example.com
+2025-05-20 10:02:00,105 [INFO] 127.0.0.1 - - [20/May/2025 10:02:00] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 10:02:00,109 [INFO] 127.0.0.1 - - [20/May/2025 10:02:00] "GET /login HTTP/1.1" 200 -
+2025-05-20 10:02:02,408 [INFO] Baþarýlý giriþ: testuser1747724517@example.com
+2025-05-20 10:02:02,409 [INFO] 127.0.0.1 - - [20/May/2025 10:02:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 10:02:02,415 [INFO] 127.0.0.1 - - [20/May/2025 10:02:02] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:02:07,292 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 10:02:07,293 [INFO] 127.0.0.1 - - [20/May/2025 10:02:07] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 10:02:09,483 [INFO] 127.0.0.1 - - [20/May/2025 10:02:09] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:02:11,388 [INFO] 127.0.0.1 - - [20/May/2025 10:02:11] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:02:16,559 [INFO] 127.0.0.1 - - [20/May/2025 10:02:16] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:02:16,869 [INFO] 127.0.0.1 - - [20/May/2025 10:02:16] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 10:02:21,535 [INFO] 127.0.0.1 - - [20/May/2025 10:02:21] "GET / HTTP/1.1" 200 -
+2025-05-20 10:02:21,562 [INFO] 127.0.0.1 - - [20/May/2025 10:02:21] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:02:33,103 [INFO] 127.0.0.1 - - [20/May/2025 10:02:33] "GET / HTTP/1.1" 200 -
+2025-05-20 10:02:33,397 [INFO] 127.0.0.1 - - [20/May/2025 10:02:33] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:02:38,179 [INFO] 127.0.0.1 - - [20/May/2025 10:02:38] "GET / HTTP/1.1" 200 -
+2025-05-20 10:02:38,193 [INFO] 127.0.0.1 - - [20/May/2025 10:02:38] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 10:02:38,512 [INFO] 127.0.0.1 - - [20/May/2025 10:02:38] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 10:02:38,958 [INFO] 127.0.0.1 - - [20/May/2025 10:02:38] "GET /personal HTTP/1.1" 200 -
+2025-05-20 10:02:43,524 [INFO] Yeni kullanýcý kaydedildi: testuser1747724561@example.com
+2025-05-20 10:02:43,524 [INFO] 127.0.0.1 - - [20/May/2025 10:02:43] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 10:02:43,530 [INFO] 127.0.0.1 - - [20/May/2025 10:02:43] "GET /login HTTP/1.1" 200 -
+2025-05-20 10:02:45,356 [INFO] Baþarýlý giriþ: testuser1747724561@example.com
+2025-05-20 10:02:45,357 [INFO] 127.0.0.1 - - [20/May/2025 10:02:45] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 10:02:45,364 [INFO] 127.0.0.1 - - [20/May/2025 10:02:45] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:02:49,828 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 10:02:49,830 [INFO] 127.0.0.1 - - [20/May/2025 10:02:49] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 10:02:52,165 [INFO] 127.0.0.1 - - [20/May/2025 10:02:52] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:02:53,869 [INFO] 127.0.0.1 - - [20/May/2025 10:02:53] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:03:00,085 [INFO] 127.0.0.1 - - [20/May/2025 10:03:00] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:03:00,400 [INFO] 127.0.0.1 - - [20/May/2025 10:03:00] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 10:03:05,801 [INFO] 127.0.0.1 - - [20/May/2025 10:03:05] "GET / HTTP/1.1" 200 -
+2025-05-20 10:03:05,830 [INFO] 127.0.0.1 - - [20/May/2025 10:03:05] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:03:16,886 [INFO] 127.0.0.1 - - [20/May/2025 10:03:16] "GET / HTTP/1.1" 200 -
+2025-05-20 10:03:17,197 [INFO] 127.0.0.1 - - [20/May/2025 10:03:17] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:05:13,618 [INFO]  * Detected change in 'C:\\Users\\trknt\\Desktop\\hatayonetimi\\hatayonetimi\\app.py', reloading
+2025-05-20 10:05:13,680 [INFO]  * Restarting with stat
+2025-05-20 10:05:14,175 [WARNING]  * Debugger is active!
+2025-05-20 10:05:14,180 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 10:05:32,208 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-20 10:05:32,208 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-20 10:05:32,210 [INFO]  * Restarting with stat
+2025-05-20 10:05:32,526 [WARNING]  * Debugger is active!
+2025-05-20 10:05:32,530 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 10:05:34,829 [INFO] 127.0.0.1 - - [20/May/2025 10:05:34] "GET / HTTP/1.1" 200 -
+2025-05-20 10:05:34,885 [INFO] 127.0.0.1 - - [20/May/2025 10:05:34] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:05:37,528 [INFO] 127.0.0.1 - - [20/May/2025 10:05:37] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:05:40,516 [INFO] 127.0.0.1 - - [20/May/2025 10:05:40] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:05:42,006 [INFO] 127.0.0.1 - - [20/May/2025 10:05:42] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:06:00,162 [INFO] 127.0.0.1 - - [20/May/2025 10:06:00] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:06:00,191 [INFO] 127.0.0.1 - - [20/May/2025 10:06:00] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:08:27,311 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-20 10:08:27,311 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-20 10:08:27,312 [INFO]  * Restarting with stat
+2025-05-20 10:08:27,675 [WARNING]  * Debugger is active!
+2025-05-20 10:08:27,681 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 10:08:29,676 [INFO] 127.0.0.1 - - [20/May/2025 10:08:29] "GET / HTTP/1.1" 200 -
+2025-05-20 10:08:29,744 [INFO] 127.0.0.1 - - [20/May/2025 10:08:29] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:08:32,516 [INFO] 127.0.0.1 - - [20/May/2025 10:08:32] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:08:33,722 [INFO] 127.0.0.1 - - [20/May/2025 10:08:33] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:08:35,160 [INFO] 127.0.0.1 - - [20/May/2025 10:08:35] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:08:48,398 [INFO] 127.0.0.1 - - [20/May/2025 10:08:48] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:08:48,430 [INFO] 127.0.0.1 - - [20/May/2025 10:08:48] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:13:54,872 [INFO]  * Detected change in 'C:\\Users\\trknt\\Desktop\\hatayonetimi\\hatayonetimi\\app.py', reloading
+2025-05-20 10:13:54,902 [INFO]  * Restarting with stat
+2025-05-20 10:13:55,226 [WARNING]  * Debugger is active!
+2025-05-20 10:13:55,230 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 10:14:00,945 [INFO] 127.0.0.1 - - [20/May/2025 10:14:00] "GET / HTTP/1.1" 200 -
+2025-05-20 10:14:01,017 [INFO] 127.0.0.1 - - [20/May/2025 10:14:01] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:14:02,174 [INFO] 127.0.0.1 - - [20/May/2025 10:14:02] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:14:04,771 [INFO] 127.0.0.1 - - [20/May/2025 10:14:04] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:14:05,997 [INFO] 127.0.0.1 - - [20/May/2025 10:14:05] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:14:21,545 [INFO] 127.0.0.1 - - [20/May/2025 10:14:21] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:14:21,592 [INFO] 127.0.0.1 - - [20/May/2025 10:14:21] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:15:01,508 [INFO] 127.0.0.1 - - [20/May/2025 10:15:01] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:15:01,542 [INFO] 127.0.0.1 - - [20/May/2025 10:15:01] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:20:09,774 [INFO] 127.0.0.1 - - [20/May/2025 10:20:09] "GET / HTTP/1.1" 200 -
+2025-05-20 10:20:09,800 [INFO] 127.0.0.1 - - [20/May/2025 10:20:09] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 10:20:11,412 [INFO] 127.0.0.1 - - [20/May/2025 10:20:11] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:20:12,390 [INFO] 127.0.0.1 - - [20/May/2025 10:20:12] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:20:13,691 [INFO] 127.0.0.1 - - [20/May/2025 10:20:13] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:20:27,600 [INFO] 127.0.0.1 - - [20/May/2025 10:20:27] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:20:27,638 [INFO] 127.0.0.1 - - [20/May/2025 10:20:27] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:27:18,374 [INFO] 127.0.0.1 - - [20/May/2025 10:27:18] "GET / HTTP/1.1" 200 -
+2025-05-20 10:27:18,394 [INFO] 127.0.0.1 - - [20/May/2025 10:27:18] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 10:27:18,662 [INFO] 127.0.0.1 - - [20/May/2025 10:27:18] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 10:27:19,067 [INFO] 127.0.0.1 - - [20/May/2025 10:27:19] "GET /personal HTTP/1.1" 200 -
+2025-05-20 10:27:23,135 [INFO] Yeni kullanýcý kaydedildi: testuser1747726040@example.com
+2025-05-20 10:27:23,136 [INFO] 127.0.0.1 - - [20/May/2025 10:27:23] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 10:27:23,146 [INFO] 127.0.0.1 - - [20/May/2025 10:27:23] "GET /login HTTP/1.1" 200 -
+2025-05-20 10:27:24,821 [INFO] Baþarýlý giriþ: testuser1747726040@example.com
+2025-05-20 10:27:24,823 [INFO] 127.0.0.1 - - [20/May/2025 10:27:24] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 10:27:24,830 [INFO] 127.0.0.1 - - [20/May/2025 10:27:24] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:27:29,618 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 10:27:29,619 [INFO] 127.0.0.1 - - [20/May/2025 10:27:29] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 10:27:31,463 [INFO] 127.0.0.1 - - [20/May/2025 10:27:31] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:27:32,941 [INFO] 127.0.0.1 - - [20/May/2025 10:27:32] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:27:38,659 [INFO] 127.0.0.1 - - [20/May/2025 10:27:38] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:27:38,943 [INFO] 127.0.0.1 - - [20/May/2025 10:27:38] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 10:27:47,997 [INFO] 127.0.0.1 - - [20/May/2025 10:27:47] "GET / HTTP/1.1" 200 -
+2025-05-20 10:27:48,007 [INFO] 127.0.0.1 - - [20/May/2025 10:27:48] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 10:27:48,299 [INFO] 127.0.0.1 - - [20/May/2025 10:27:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 10:27:48,718 [INFO] 127.0.0.1 - - [20/May/2025 10:27:48] "GET /personal HTTP/1.1" 200 -
+2025-05-20 10:27:53,410 [INFO] Yeni kullanýcý kaydedildi: testuser1747726071@example.com
+2025-05-20 10:27:53,410 [INFO] 127.0.0.1 - - [20/May/2025 10:27:53] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 10:27:53,416 [INFO] 127.0.0.1 - - [20/May/2025 10:27:53] "GET /login HTTP/1.1" 200 -
+2025-05-20 10:27:55,047 [INFO] Baþarýlý giriþ: testuser1747726071@example.com
+2025-05-20 10:27:55,049 [INFO] 127.0.0.1 - - [20/May/2025 10:27:55] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 10:27:55,055 [INFO] 127.0.0.1 - - [20/May/2025 10:27:55] "GET /products HTTP/1.1" 200 -
+2025-05-20 10:28:00,657 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 10:28:00,658 [INFO] 127.0.0.1 - - [20/May/2025 10:28:00] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 10:28:02,854 [INFO] 127.0.0.1 - - [20/May/2025 10:28:02] "GET /cart HTTP/1.1" 200 -
+2025-05-20 10:28:04,316 [INFO] 127.0.0.1 - - [20/May/2025 10:28:04] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 10:28:11,144 [INFO] 127.0.0.1 - - [20/May/2025 10:28:11] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:28:11,462 [INFO] 127.0.0.1 - - [20/May/2025 10:28:11] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 10:29:39,951 [INFO] 127.0.0.1 - - [20/May/2025 10:29:39] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:29:39,984 [INFO] 127.0.0.1 - - [20/May/2025 10:29:39] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 10:57:10,937 [INFO] 127.0.0.1 - - [20/May/2025 10:57:10] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 10:57:10,965 [INFO] 127.0.0.1 - - [20/May/2025 10:57:10] "[36mGET /static/logo.png HTTP/1.1[0m" 304 -
+2025-05-20 11:36:29,776 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-20 11:36:29,776 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-20 11:36:29,777 [INFO]  * Restarting with stat
+2025-05-20 11:36:30,094 [WARNING]  * Debugger is active!
+2025-05-20 11:36:30,098 [INFO]  * Debugger PIN: 379-842-519
+2025-05-20 11:36:53,678 [INFO] 127.0.0.1 - - [20/May/2025 11:36:53] "GET / HTTP/1.1" 200 -
+2025-05-20 11:36:53,762 [INFO] 127.0.0.1 - - [20/May/2025 11:36:53] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 11:36:54,205 [INFO] 127.0.0.1 - - [20/May/2025 11:36:54] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 11:36:54,638 [INFO] 127.0.0.1 - - [20/May/2025 11:36:54] "GET /personal HTTP/1.1" 200 -
+2025-05-20 11:36:59,506 [INFO] Yeni kullanýcý kaydedildi: testuser1747730217@example.com
+2025-05-20 11:36:59,508 [INFO] 127.0.0.1 - - [20/May/2025 11:36:59] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 11:36:59,515 [INFO] 127.0.0.1 - - [20/May/2025 11:36:59] "GET /login HTTP/1.1" 200 -
+2025-05-20 11:37:01,470 [INFO] Baþarýlý giriþ: testuser1747730217@example.com
+2025-05-20 11:37:01,472 [INFO] 127.0.0.1 - - [20/May/2025 11:37:01] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 11:37:01,485 [INFO] 127.0.0.1 - - [20/May/2025 11:37:01] "GET /products HTTP/1.1" 200 -
+2025-05-20 11:37:07,180 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 11:37:07,183 [INFO] 127.0.0.1 - - [20/May/2025 11:37:07] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 11:37:09,065 [INFO] 127.0.0.1 - - [20/May/2025 11:37:09] "GET /cart HTTP/1.1" 200 -
+2025-05-20 11:37:11,077 [INFO] 127.0.0.1 - - [20/May/2025 11:37:11] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 11:37:16,857 [INFO] 127.0.0.1 - - [20/May/2025 11:37:16] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 11:37:17,139 [INFO] 127.0.0.1 - - [20/May/2025 11:37:17] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 11:37:22,283 [INFO] 127.0.0.1 - - [20/May/2025 11:37:22] "GET / HTTP/1.1" 200 -
+2025-05-20 11:37:22,305 [INFO] 127.0.0.1 - - [20/May/2025 11:37:22] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 11:37:34,481 [INFO] 127.0.0.1 - - [20/May/2025 11:37:34] "GET / HTTP/1.1" 200 -
+2025-05-20 11:37:34,776 [INFO] 127.0.0.1 - - [20/May/2025 11:37:34] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 11:37:39,657 [INFO] 127.0.0.1 - - [20/May/2025 11:37:39] "GET / HTTP/1.1" 200 -
+2025-05-20 11:37:39,990 [INFO] 127.0.0.1 - - [20/May/2025 11:37:39] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-20 11:37:40,242 [INFO] 127.0.0.1 - - [20/May/2025 11:37:40] "GET /personal HTTP/1.1" 200 -
+2025-05-20 11:37:40,370 [INFO] 127.0.0.1 - - [20/May/2025 11:37:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 11:37:40,515 [INFO] 127.0.0.1 - - [20/May/2025 11:37:40] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-20 11:37:44,472 [INFO] Yeni kullanýcý kaydedildi: testuser1747730261@example.com
+2025-05-20 11:37:44,472 [INFO] 127.0.0.1 - - [20/May/2025 11:37:44] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-20 11:37:44,477 [INFO] 127.0.0.1 - - [20/May/2025 11:37:44] "GET /login HTTP/1.1" 200 -
+2025-05-20 11:37:46,149 [INFO] Baþarýlý giriþ: testuser1747730261@example.com
+2025-05-20 11:37:46,150 [INFO] 127.0.0.1 - - [20/May/2025 11:37:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-20 11:37:46,222 [INFO] 127.0.0.1 - - [20/May/2025 11:37:46] "GET /products HTTP/1.1" 200 -
+2025-05-20 11:37:52,563 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-20 11:37:52,563 [INFO] 127.0.0.1 - - [20/May/2025 11:37:52] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-20 11:37:54,157 [INFO] 127.0.0.1 - - [20/May/2025 11:37:54] "GET /cart HTTP/1.1" 200 -
+2025-05-20 11:37:56,241 [INFO] 127.0.0.1 - - [20/May/2025 11:37:56] "GET /checkout HTTP/1.1" 200 -
+2025-05-20 11:38:02,404 [INFO] 127.0.0.1 - - [20/May/2025 11:38:02] "POST /odeme HTTP/1.1" 200 -
+2025-05-20 11:38:02,713 [INFO] 127.0.0.1 - - [20/May/2025 11:38:02] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-20 11:38:08,106 [INFO] 127.0.0.1 - - [20/May/2025 11:38:08] "GET / HTTP/1.1" 200 -
+2025-05-20 11:38:08,150 [INFO] 127.0.0.1 - - [20/May/2025 11:38:08] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-20 11:38:19,139 [INFO] 127.0.0.1 - - [20/May/2025 11:38:19] "GET / HTTP/1.1" 200 -
+2025-05-20 11:38:19,412 [INFO] 127.0.0.1 - - [20/May/2025 11:38:19] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-25 00:38:10,950 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-05-25 00:38:10,951 [INFO] [33mPress CTRL+C to quit[0m
+2025-05-25 00:38:10,953 [INFO]  * Restarting with stat
+2025-05-25 00:38:11,337 [WARNING]  * Debugger is active!
+2025-05-25 00:38:11,350 [INFO]  * Debugger PIN: 379-842-519
+2025-05-25 00:38:15,346 [INFO] 127.0.0.1 - - [25/May/2025 00:38:15] "GET / HTTP/1.1" 200 -
+2025-05-25 00:38:15,427 [INFO] 127.0.0.1 - - [25/May/2025 00:38:15] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-25 00:38:15,654 [INFO] 127.0.0.1 - - [25/May/2025 00:38:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 00:38:48,346 [INFO] 127.0.0.1 - - [25/May/2025 00:38:48] "GET / HTTP/1.1" 200 -
+2025-05-25 00:38:48,367 [INFO] 127.0.0.1 - - [25/May/2025 00:38:48] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-25 00:38:48,620 [INFO] 127.0.0.1 - - [25/May/2025 00:38:48] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 00:38:49,093 [INFO] 127.0.0.1 - - [25/May/2025 00:38:49] "GET /personal HTTP/1.1" 200 -
+2025-05-25 00:38:53,065 [INFO] Yeni kullanýcý kaydedildi: testuser1748122730@example.com
+2025-05-25 00:38:53,065 [INFO] 127.0.0.1 - - [25/May/2025 00:38:53] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-25 00:38:53,071 [INFO] 127.0.0.1 - - [25/May/2025 00:38:53] "GET /login HTTP/1.1" 200 -
+2025-05-25 00:38:54,648 [INFO] Baþarýlý giriþ: testuser1748122730@example.com
+2025-05-25 00:38:54,656 [INFO] 127.0.0.1 - - [25/May/2025 00:38:54] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-25 00:38:54,664 [INFO] 127.0.0.1 - - [25/May/2025 00:38:54] "GET /products HTTP/1.1" 200 -
+2025-05-25 00:38:59,599 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-25 00:38:59,600 [INFO] 127.0.0.1 - - [25/May/2025 00:38:59] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-25 00:39:02,057 [INFO] 127.0.0.1 - - [25/May/2025 00:39:02] "GET /cart HTTP/1.1" 200 -
+2025-05-25 00:39:03,215 [INFO] 127.0.0.1 - - [25/May/2025 00:39:03] "GET /checkout HTTP/1.1" 200 -
+2025-05-25 00:39:09,817 [INFO] 127.0.0.1 - - [25/May/2025 00:39:09] "POST /odeme HTTP/1.1" 200 -
+2025-05-25 00:39:10,141 [INFO] 127.0.0.1 - - [25/May/2025 00:39:10] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-25 00:39:15,867 [INFO] 127.0.0.1 - - [25/May/2025 00:39:15] "GET / HTTP/1.1" 200 -
+2025-05-25 00:39:15,877 [INFO] 127.0.0.1 - - [25/May/2025 00:39:15] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-25 00:39:27,210 [INFO] 127.0.0.1 - - [25/May/2025 00:39:27] "GET / HTTP/1.1" 200 -
+2025-05-25 00:39:27,529 [INFO] 127.0.0.1 - - [25/May/2025 00:39:27] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-25 00:39:35,834 [INFO] 127.0.0.1 - - [25/May/2025 00:39:35] "GET / HTTP/1.1" 200 -
+2025-05-25 00:39:35,843 [INFO] 127.0.0.1 - - [25/May/2025 00:39:35] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-05-25 00:39:36,100 [INFO] 127.0.0.1 - - [25/May/2025 00:39:36] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-25 00:39:36,456 [INFO] 127.0.0.1 - - [25/May/2025 00:39:36] "GET /personal HTTP/1.1" 200 -
+2025-05-25 00:39:40,405 [INFO] Yeni kullanýcý kaydedildi: testuser1748122778@example.com
+2025-05-25 00:39:40,406 [INFO] 127.0.0.1 - - [25/May/2025 00:39:40] "[32mPOST /personal HTTP/1.1[0m" 302 -
+2025-05-25 00:39:40,410 [INFO] 127.0.0.1 - - [25/May/2025 00:39:40] "GET /login HTTP/1.1" 200 -
+2025-05-25 00:39:42,544 [INFO] Baþarýlý giriþ: testuser1748122778@example.com
+2025-05-25 00:39:42,545 [INFO] 127.0.0.1 - - [25/May/2025 00:39:42] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-05-25 00:39:42,551 [INFO] 127.0.0.1 - - [25/May/2025 00:39:42] "GET /products HTTP/1.1" 200 -
+2025-05-25 00:39:47,731 [INFO] Sepete ürün eklendi: IRRESISTIBLE GIVENCHY
+2025-05-25 00:39:47,732 [INFO] 127.0.0.1 - - [25/May/2025 00:39:47] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-05-25 00:39:49,647 [INFO] 127.0.0.1 - - [25/May/2025 00:39:49] "GET /cart HTTP/1.1" 200 -
+2025-05-25 00:39:51,114 [INFO] 127.0.0.1 - - [25/May/2025 00:39:51] "GET /checkout HTTP/1.1" 200 -
+2025-05-25 00:39:57,470 [INFO] 127.0.0.1 - - [25/May/2025 00:39:57] "POST /odeme HTTP/1.1" 200 -
+2025-05-25 00:39:57,783 [INFO] 127.0.0.1 - - [25/May/2025 00:39:57] "GET /static/logo.png HTTP/1.1" 200 -
+2025-05-25 00:40:02,762 [INFO] 127.0.0.1 - - [25/May/2025 00:40:02] "GET / HTTP/1.1" 200 -
+2025-05-25 00:40:02,770 [INFO] 127.0.0.1 - - [25/May/2025 00:40:02] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-05-25 00:40:14,475 [INFO] 127.0.0.1 - - [25/May/2025 00:40:14] "GET / HTTP/1.1" 200 -
+2025-05-25 00:40:14,777 [INFO] 127.0.0.1 - - [25/May/2025 00:40:14] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-09-22 09:59:58,072 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-09-22 09:59:58,073 [INFO] [33mPress CTRL+C to quit[0m
+2025-09-22 09:59:58,074 [INFO]  * Restarting with stat
+2025-09-22 09:59:58,306 [WARNING]  * Debugger is active!
+2025-09-22 09:59:58,310 [INFO]  * Debugger PIN: 698-641-234
+2025-09-22 10:00:28,798 [INFO] 127.0.0.1 - - [22/Sep/2025 10:00:28] "GET / HTTP/1.1" 200 -
+2025-09-22 10:00:28,894 [INFO] 127.0.0.1 - - [22/Sep/2025 10:00:28] "GET /static/logo1.png HTTP/1.1" 200 -
+2025-09-22 10:00:41,125 [INFO] 127.0.0.1 - - [22/Sep/2025 10:00:41] "GET /personal HTTP/1.1" 200 -
+2025-09-22 10:00:48,678 [INFO] 127.0.0.1 - - [22/Sep/2025 10:00:48] "POST /personal HTTP/1.1" 200 -
+2025-09-22 10:01:06,712 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:06] "GET /personal HTTP/1.1" 200 -
+2025-09-22 10:01:08,251 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:08] "GET /login HTTP/1.1" 200 -
+2025-09-22 10:01:10,555 [INFO] Baþarýlý giriþ: turkantugce1@gmail.com
+2025-09-22 10:01:10,557 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:10] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-09-22 10:01:10,628 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:10] "GET /products HTTP/1.1" 200 -
+2025-09-22 10:01:23,221 [INFO] Sepete ürün eklendi: SoKind Shampoo
+2025-09-22 10:01:23,224 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:23] "POST /api/add-to-cart HTTP/1.1" 200 -
+2025-09-22 10:01:29,060 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:29] "GET /cart HTTP/1.1" 200 -
+2025-09-22 10:01:32,924 [INFO] 127.0.0.1 - - [22/Sep/2025 10:01:32] "GET /checkout HTTP/1.1" 200 -
+2025-09-22 10:02:03,780 [INFO] 127.0.0.1 - - [22/Sep/2025 10:02:03] "POST /odeme HTTP/1.1" 200 -
+2025-09-22 10:02:03,835 [INFO] 127.0.0.1 - - [22/Sep/2025 10:02:03] "GET /static/logo.png HTTP/1.1" 200 -
+2025-09-22 10:02:15,877 [INFO] 127.0.0.1 - - [22/Sep/2025 10:02:15] "GET / HTTP/1.1" 200 -
+2025-09-22 10:02:15,911 [INFO] 127.0.0.1 - - [22/Sep/2025 10:02:15] "[36mGET /static/logo1.png HTTP/1.1[0m" 304 -
+2025-09-22 10:02:18,439 [INFO] 127.0.0.1 - - [22/Sep/2025 10:02:18] "GET /products HTTP/1.1" 200 -
